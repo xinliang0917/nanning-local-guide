@@ -1,0 +1,230 @@
+﻿{
+  "category": "event",
+  "total": 8,
+  "updated_at": "2025-06",
+  "list": [
+    {
+      "id": "poi_event_001",
+      "name": "南宁国际民歌艺术节",
+      "category": "event",
+      "sub_category": "音乐节",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385,
+          22.808
+        ]
+      },
+      "address": "南宁市（主会场：广西体育中心）",
+      "phone": "每年秋季举办的国际民歌盛会，邀请国内外著名歌手和艺术团体演出。",
+      "tags": [
+        "民歌",
+        "国际",
+        "大型活动"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "南宁最具影响力的文化盛事",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_002",
+      "name": "广西三月三·八桂嘉年华",
+      "category": "event",
+      "sub_category": "传统节日",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37,
+          22.82
+        ]
+      },
+      "address": "南宁市各城区",
+      "phone": "广西壮族传统节日三月三，全自治区放假3天，各地举办山歌对唱、抛绣球、竹竿舞等民俗活动。",
+      "tags": [
+        "壮族",
+        "传统",
+        "民俗",
+        "山歌"
+      ],
+      "rating": 4.9,
+      "price_level": "",
+      "business_hours": "体验壮族文化的绝佳时机",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_003",
+      "name": "中国-东盟博览会",
+      "category": "event",
+      "sub_category": "展会",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385,
+          22.808
+        ]
+      },
+      "address": "南宁国际会展中心",
+      "phone": "每年在南宁举办的中国与东盟国家经贸合作盛会，同期举办南宁国际民歌艺术节。",
+      "tags": [
+        "东盟",
+        "展会",
+        "国际",
+        "经贸"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "了解东盟文化的好机会",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_004",
+      "name": "南宁青秀山新春灯会",
+      "category": "event",
+      "sub_category": "灯会",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.397,
+          22.782
+        ]
+      },
+      "address": "青秀山风景区",
+      "phone": "每年春节期间在青秀山举办的大型灯会，数十组大型彩灯点亮夜空。",
+      "tags": [
+        "春节",
+        "灯会",
+        "青秀山",
+        "夜景"
+      ],
+      "rating": 4.6,
+      "price_level": "¥¥",
+      "business_hours": "春节必去的南宁打卡活动",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_005",
+      "name": "南宁马拉松",
+      "category": "event",
+      "sub_category": "体育赛事",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37,
+          22.81
+        ]
+      },
+      "address": "南宁市（起终点：民族广场）",
+      "phone": "每年举办的国际马拉松赛事，途经南宁地标建筑和最美跑道。",
+      "tags": [
+        "马拉松",
+        "体育",
+        "跑步",
+        "民族大道"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "南宁最大的体育赛事",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_006",
+      "name": "南宁东盟美食节",
+      "category": "event",
+      "sub_category": "美食节",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385,
+          22.808
+        ]
+      },
+      "address": "南宁国际会展中心",
+      "phone": "每年东盟博览会期间举办的美食盛宴，汇集东盟各国及广西特色美食。",
+      "tags": [
+        "美食",
+        "东盟",
+        "夜市",
+        "国际"
+      ],
+      "rating": 4.5,
+      "price_level": "¥¥",
+      "business_hours": "南宁吃货的天堂",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_007",
+      "name": "南宁圣诞跨年活动",
+      "category": "event",
+      "sub_category": "节日活动",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392,
+          22.818
+        ]
+      },
+      "address": "万象城、朝阳商圈等地",
+      "phone": "每年圣诞节和跨年夜，南宁各大商圈举办灯光秀、倒计时等活动。",
+      "tags": [
+        "圣诞",
+        "跨年",
+        "万象城",
+        "朝阳"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "南宁最浪漫的节日",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_event_008",
+      "name": "方特东盟神画泼水节",
+      "category": "event",
+      "sub_category": "主题活动",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.43,
+          22.79
+        ]
+      },
+      "address": "南宁方特东盟神画",
+      "phone": "夏季方特举办的东南亚风情泼水节活动，水枪大战、泰式泼水祈福。",
+      "tags": [
+        "方特",
+        "泼水节",
+        "夏季",
+        "亲子"
+      ],
+      "rating": 4.6,
+      "price_level": "¥¥¥",
+      "business_hours": "南宁夏日清凉好去处",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    }
+  ]
+}

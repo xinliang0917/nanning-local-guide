@@ -1,0 +1,20 @@
+﻿{
+  "name": "nanning-local-guide-api",
+  "version": "1.0.0",
+  "description": "南宁地陪后端 API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "import": "node src/scripts/importData.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "openai": "^4.82.0"
+  }
+}

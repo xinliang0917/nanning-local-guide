@@ -1,0 +1,7255 @@
+﻿{
+  "category": "attraction",
+  "total": 278,
+  "updated_at": "2025-06",
+  "list": [
+    {
+      "id": "poi_attraction_B030305711",
+      "name": "青秀山风景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.395254,
+          22.78866
+        ]
+      },
+      "address": "凤岭南路6-6号",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030176Y",
+      "name": "南湖公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.351374,
+          22.804765
+        ]
+      },
+      "address": "双拥路1号",
+      "phone": "0771-5324932;0771-5333610",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030301P6V",
+      "name": "石门公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.386253,
+          22.807147
+        ]
+      },
+      "address": "民族大道118号",
+      "phone": "0771-5511962;0771-5557962",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030302QCX",
+      "name": "南宁市人民公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.330975,
+          22.828576
+        ]
+      },
+      "address": "民生街道民生街道人民东路1号",
+      "phone": "0771-5620468;0771-5637639",
+      "tags": [
+        "风景名胜",
+        "省级景点"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFAQ0WA",
+      "name": "狮山公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.342052,
+          22.859303
+        ]
+      },
+      "address": "朝阳街道邕武路4号",
+      "phone": "0771-3317173;0771-3927351",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGBHIMQ",
+      "name": "南宁方特东盟神画",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.414681,
+          22.763753
+        ]
+      },
+      "address": "青环路66号",
+      "phone": "0771-5495888;4001660006",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TGRR",
+      "name": "民歌湖国际音乐小镇",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.375129,
+          22.809576
+        ]
+      },
+      "address": "金浦路23号民歌广场旁",
+      "phone": "15676722464",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0I2A7L79A",
+      "name": "荫生植物园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.391168,
+          22.791551
+        ]
+      },
+      "address": "凤翼路青秀山风景区(西北角)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "植物园"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJM58NI",
+      "name": "青秀山风景区观音禅寺",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.395648,
+          22.788303
+        ]
+      },
+      "address": "青秀山管理委员会津头街道凤岭南路6号青秀山风景区内",
+      "phone": "0771-2114576",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGHEX5F",
+      "name": "南宁青秀山兰园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393211,
+          22.792492
+        ]
+      },
+      "address": "青秀山风景区北1门附近",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030302Q8C",
+      "name": "南宁动物园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.268525,
+          22.834889
+        ]
+      },
+      "address": "大学东路73号",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFIHK23Q",
+      "name": "南宁园博园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.4779,
+          22.723272
+        ]
+      },
+      "address": "蒲兴大道20号",
+      "phone": "0771-6770022;0771-6770900",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UCGF",
+      "name": "昆仑关旅游风景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.684024,
+          23.091938
+        ]
+      },
+      "address": "昆仑镇南梧二级公路昆仑关",
+      "phone": "0771-2856345",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303008AB",
+      "name": "南宁市金花茶公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.355706,
+          22.818716
+        ]
+      },
+      "address": "建政街道葛村路3-5号金花茶大厦",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0IDXZJ8KI",
+      "name": "莫奈花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.411228,
+          22.791505
+        ]
+      },
+      "address": "青秀山风景区内(东侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHL3M09",
+      "name": "那考河湿地公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.378154,
+          22.872246
+        ]
+      },
+      "address": "金川路",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303005E3",
+      "name": "新秀公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.288521,
+          22.819764
+        ]
+      },
+      "address": "明秀西路159号",
+      "phone": "0771-3834844",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030SYX5",
+      "name": "金湖广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.370341,
+          22.813529
+        ]
+      },
+      "address": "民族大道98-3号",
+      "phone": "0771-5516583",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303076YW",
+      "name": "云顶观光",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.36955,
+          22.8158
+        ]
+      },
+      "address": "金湖路59号地王大厦59层",
+      "phone": "0771-5537733",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303054SM",
+      "name": "南湖公园名树博览园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.358634,
+          22.807286
+        ]
+      },
+      "address": "双拥路1号",
+      "phone": "0771-5324932",
+      "tags": [
+        "公园广场",
+        "植物园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030301321",
+      "name": "民族广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33224,
+          22.813817
+        ]
+      },
+      "address": "民族大道49-2号",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFIPLMP6",
+      "name": "百益上河城",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.30594,
+          22.786695
+        ]
+      },
+      "address": "A16栋106号妙丝妮内衣店",
+      "phone": "0771-4309898",
+      "tags": [
+        "风景名胜",
+        "国家级景点|购物服务",
+        "商场",
+        "普通商场|购物服务",
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFM4N54X",
+      "name": "相思小镇",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.24452,
+          22.858737
+        ]
+      },
+      "address": "相思湖东路31号",
+      "phone": "15977753889",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305WBL",
+      "name": "南宁孔庙",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393525,
+          22.777961
+        ]
+      },
+      "address": "青环路9号",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGDFXAC",
+      "name": "民生广场-畅游阁",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.318486,
+          22.812654
+        ]
+      },
+      "address": "民族大道与江北大道交叉口西南60米",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH6LBLT",
+      "name": "南宁市江南公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.278842,
+          22.785757
+        ]
+      },
+      "address": "壮锦大道17号",
+      "phone": "0771-5497769",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030567E",
+      "name": "青秀山风景区-龙象塔",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.389931,
+          22.780431
+        ]
+      },
+      "address": "青秀山景区内",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFLQY3C",
+      "name": "九曲湾度假村",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.4187,
+          22.884352
+        ]
+      },
+      "address": "三塘镇温泉路9号",
+      "phone": "0771-5820999",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030VM58",
+      "name": "南宁市花卉公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.292819,
+          22.859679
+        ]
+      },
+      "address": "安阳路7号",
+      "phone": "0771-3132290",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJ9OJRR",
+      "name": "南宁极地海洋世界",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.254138,
+          22.788403
+        ]
+      },
+      "address": "沙井大道与亭洪路交叉口东200米路北",
+      "phone": "0771-3232110",
+      "tags": [
+        "公园广场",
+        "水族馆"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030301ZNY",
+      "name": "大明山",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.442293,
+          23.481954
+        ]
+      },
+      "address": "两江镇明山路1号",
+      "phone": "0771-6096888",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKDJKJH",
+      "name": "美丽南方",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.150108,
+          22.811562
+        ]
+      },
+      "address": "石埠街道办事处忠良村3队57号",
+      "phone": "15878340542",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030VM43",
+      "name": "大龙湖风景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.583701,
+          23.575193
+        ]
+      },
+      "address": "西燕镇大龙洞村",
+      "phone": "0771-5285153",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030302GCZ",
+      "name": "花花大世界",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.271613,
+          23.019428
+        ]
+      },
+      "address": "双桥镇伊岭工业区C-3号",
+      "phone": "0771-6264661",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030301T5B",
+      "name": "伊岭岩",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.296673,
+          23.039562
+        ]
+      },
+      "address": "双桥镇南武大道",
+      "phone": "0771-6260420;0771-6264568",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TBN3",
+      "name": "蒲津公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.492243,
+          22.750841
+        ]
+      },
+      "address": "银峰路101号",
+      "phone": "0771-4712219",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TLB6",
+      "name": "中华茉莉园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.262973,
+          22.779348
+        ]
+      },
+      "address": "至校椅二级公路旁",
+      "phone": "18212164051",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJZ6MPF",
+      "name": "邕江夜游",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.312886,
+          22.812054
+        ]
+      },
+      "address": "民生路131号旅游码头(民生广场内邕字碑旁)",
+      "phone": "0771-5587688",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303073QE",
+      "name": "南宁市邕江一桥江滨休闲公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317421,
+          22.807712
+        ]
+      },
+      "address": "星光大道1号",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0IKVACL9Y",
+      "name": "南宁伊特诺·艺术花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35276,
+          22.873307
+        ]
+      },
+      "address": "大鸡村四方岭6队66-6号",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305TJC",
+      "name": "五象岭森林公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.347958,
+          22.753725
+        ]
+      },
+      "address": "五象岭路36号",
+      "phone": "0771-5814402",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305AGX",
+      "name": "广西壮族自治区药用植物园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.376894,
+          22.853722
+        ]
+      },
+      "address": "长堽路189号",
+      "phone": "0771-5603072;0771-5611352",
+      "tags": [
+        "公园广场",
+        "植物园"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UBXS",
+      "name": "邕州阁",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.366881,
+          22.795494
+        ]
+      },
+      "address": "凤岭南路1号(青秀山地铁站B口步行390米)",
+      "phone": "15777188111",
+      "tags": [
+        "风景名胜",
+        "风景名胜|住宿服务",
+        "旅馆招待所",
+        "旅馆招待所"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UNFB",
+      "name": "良凤江国家森林公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.287118,
+          22.722804
+        ]
+      },
+      "address": "友谊路78号",
+      "phone": "0771-2184866;0771-2184836;12301",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLG76Y0",
+      "name": "龙门水都风景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.253762,
+          22.896783
+        ]
+      },
+      "address": "新际路69号",
+      "phone": "0771-5600666",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TH8Q",
+      "name": "相思湖公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.24491,
+          22.835822
+        ]
+      },
+      "address": "相思湖西路7号",
+      "phone": "0771-2212272",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJID84Z",
+      "name": "缸瓦窑文化艺术村",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.403769,
+          22.763398
+        ]
+      },
+      "address": "良堤路16号",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030302HGX",
+      "name": "桃花岛",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.399629,
+          22.789493
+        ]
+      },
+      "address": "青秀山景区内",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFG8WAG4",
+      "name": "环山秀坪",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392677,
+          22.783271
+        ]
+      },
+      "address": "秀坪路青秀山风景区(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030300C1C",
+      "name": "青秀山雨林大观",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.395441,
+          22.787264
+        ]
+      },
+      "address": "风岭南路1号青秀山风景区内",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGLJHZQ",
+      "name": "青秀山风景区千年苏铁园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388753,
+          22.78439
+        ]
+      },
+      "address": "青秀山景区内",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303056L8",
+      "name": "大王滩风景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.315224,
+          22.594894
+        ]
+      },
+      "address": "那马镇大王滩水库",
+      "phone": "0771-4778127;0771-4778618;0771-4778009",
+      "tags": [
+        "风景名胜",
+        "省级景点"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030531K",
+      "name": "龙虎山",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          107.650231,
+          22.970979
+        ]
+      },
+      "address": "316省道",
+      "phone": "0771-6650057",
+      "tags": [
+        "风景名胜",
+        "国家级景点"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKVAJP6",
+      "name": "名山生态旅游区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.759484,
+          23.056855
+        ]
+      },
+      "address": "陈平镇名山村494县道马圩村路口",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGZHUGX",
+      "name": "广西高峰森林公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.359947,
+          22.953958
+        ]
+      },
+      "address": "邕武路168号",
+      "phone": "0771-3158088",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303004D1",
+      "name": "民族文物苑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.335445,
+          22.811786
+        ]
+      },
+      "address": "古城路21-7号",
+      "phone": "19162346351",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0HBR563JD",
+      "name": "青秀山风铃谷",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.400969,
+          22.781838
+        ]
+      },
+      "address": "青环路21号",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030U0T8",
+      "name": "李明瑞韦拔群烈士碑园",
+      "category": "attraction",
+      "sub_category": "生活服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.350419,
+          22.803922
+        ]
+      },
+      "address": "双拥路132号南湖公园",
+      "phone": "",
+      "tags": [
+        "丧葬设施",
+        "陵园|风景名胜",
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030300F6C",
+      "name": "南宁市邕江南岸公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317052,
+          22.806537
+        ]
+      },
+      "address": "星光大道1号(南宁剧场地铁站D口步行330米)",
+      "phone": "0771-4820030",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHBLCFZ",
+      "name": "南宁市江滨休闲公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.427153,
+          22.782601
+        ]
+      },
+      "address": "青环路",
+      "phone": "0771-4820030",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LBL7PJLM",
+      "name": "丘石公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412033,
+          22.776444
+        ]
+      },
+      "address": "青秀山风景区-丘石花园北侧",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0L1570KGP",
+      "name": "旺庆广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.367162,
+          22.811087
+        ]
+      },
+      "address": "金洲路与金洲路南二里交叉口东北60米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303054FD",
+      "name": "乡村大世界",
+      "category": "attraction",
+      "sub_category": "体育休闲服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.427033,
+          22.859538
+        ]
+      },
+      "address": "三塘南路82号",
+      "phone": "0771-2233666;0771-2233667",
+      "tags": [
+        "度假疗养场所",
+        "度假村|风景名胜",
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0JK6769NV",
+      "name": "钟鼓楼",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322564,
+          22.81252
+        ]
+      },
+      "address": "中山路与民族大道辅路交叉口东南60米",
+      "phone": "18689461703",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAJSOXCD",
+      "name": "南宁青秀山音乐大草坪",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.409909,
+          22.782357
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(东南角)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKULQCN",
+      "name": "青秀山风景区-樱花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.411697,
+          22.794356
+        ]
+      },
+      "address": "津头街道凤岭南路6-6号青秀山风景区内(东侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305OGX",
+      "name": "扬美古镇",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.064512,
+          22.839199
+        ]
+      },
+      "address": "扬美客运站南30米",
+      "phone": "0771-5555667",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFG0FM4G",
+      "name": "罗波潭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.4188,
+          23.277198
+        ]
+      },
+      "address": "罗波镇",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWRFR4",
+      "name": "桂花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.396508,
+          22.794811
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(北侧)",
+      "phone": "0771-5560662",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0GUDRT6VH",
+      "name": "埌东公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413831,
+          22.814132
+        ]
+      },
+      "address": "民族大道与枫林路交叉口",
+      "phone": "18269387668",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TEGC",
+      "name": "五象新区滨江公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.355936,
+          22.769792
+        ]
+      },
+      "address": "五象新区五象大道(青龙岗对面)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGACOIG",
+      "name": "五象新区总部休闲公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.374997,
+          22.762032
+        ]
+      },
+      "address": "云英路与凯旋路交汇处南100米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0HK3HKC2P",
+      "name": "迅龙体育文化公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.310417,
+          22.826709
+        ]
+      },
+      "address": "白苍岭路791号",
+      "phone": "15078857650",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305TJE",
+      "name": "李明瑞韦拔群等革命烈士纪念馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.350667,
+          22.803693
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜",
+        "纪念馆"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030301G8K",
+      "name": "南湖公园南湖南广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35702,
+          22.807498
+        ]
+      },
+      "address": "双拥路1号",
+      "phone": "0771-5324932",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0L2CZHI4E",
+      "name": "民生广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.314281,
+          22.812514
+        ]
+      },
+      "address": "华强街道华强街道民生路131号",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHIOHX9",
+      "name": "青瓦房古村落",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.190435,
+          22.809073
+        ]
+      },
+      "address": "石埠镇往美丽南方向600米(沿江路)",
+      "phone": "0771-3371898;13457055544;18076398018",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGPZDVI",
+      "name": "那贵樱花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.59456,
+          22.753558
+        ]
+      },
+      "address": "那贵新坡附近",
+      "phone": "0771-4241366;18076592277",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFG1ZM75",
+      "name": "水锦顺庄大峡谷旅游景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322962,
+          23.5824
+        ]
+      },
+      "address": "古零镇乐平村水锦屯",
+      "phone": "18878637833",
+      "tags": [
+        "风景名胜",
+        "国家级景点|生活服务",
+        "信息咨询中心",
+        "服务中心"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305370",
+      "name": "马山金伦洞",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.261275,
+          23.55657
+        ]
+      },
+      "address": "210国道",
+      "phone": "0771-6890128",
+      "tags": [
+        "风景名胜",
+        "省级景点"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFGOOHR",
+      "name": "南宁动物园-海洋馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265204,
+          22.835898
+        ]
+      },
+      "address": "大学西路3号",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "水族馆"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0JUHCT2YM",
+      "name": "南湖旅游·旅夫人(南宁旗舰店)",
+      "category": "attraction",
+      "sub_category": "生活服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.310585,
+          22.81245
+        ]
+      },
+      "address": "江滨路1号",
+      "phone": "",
+      "tags": [
+        "旅行社",
+        "旅行社|风景名胜",
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0HG7KIMDJ",
+      "name": "邕江北岸公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.358744,
+          22.778107
+        ]
+      },
+      "address": "荔滨大道1号",
+      "phone": "0771-5689623",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH3Y72L",
+      "name": "南湖公园-水幕电影广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.356934,
+          22.807432
+        ]
+      },
+      "address": "双拥路南湖公园(东北角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303053SQ",
+      "name": "凤凰谷",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.479433,
+          22.966205
+        ]
+      },
+      "address": "三塘镇",
+      "phone": "0771-4089706;0771-5380608",
+      "tags": [
+        "风景名胜",
+        "省级景点"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030306TY5",
+      "name": "蔡氏书香古宅群景区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.982234,
+          23.107038
+        ]
+      },
+      "address": "四八七县道",
+      "phone": "0771-5923605;13737160950",
+      "tags": [
+        "风景名胜",
+        "省级景点"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KRJC1LW3",
+      "name": "南宁夜花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.391945,
+          22.792563
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区(西北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KR0ZHCQ0",
+      "name": "广西南宁动物园猛兽区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269864,
+          22.834125
+        ]
+      },
+      "address": "大学东路73号南宁动物园",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030TF8Z",
+      "name": "南宁市体育休闲公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.406101,
+          22.800881
+        ]
+      },
+      "address": "凤岭南路11号",
+      "phone": "0771-2114690",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LGV5YASP",
+      "name": "南宁市人民公园相亲角",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.328621,
+          22.825947
+        ]
+      },
+      "address": "民生街道民生街道人民东路1号南宁市人民公园(西南角)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KRJ1ELH1",
+      "name": "邕江沿岸公园(青秀山段)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.397221,
+          22.774173
+        ]
+      },
+      "address": "青环路",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305YNU",
+      "name": "滨湖广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.362314,
+          22.815172
+        ]
+      },
+      "address": "民族大道与滨湖路交叉口北150米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLC1ZM9",
+      "name": "青秀山风景区东区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.411508,
+          22.794447
+        ]
+      },
+      "address": "凤岭南路青秀山风景区内(东北角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJZ56JW",
+      "name": "顶蛳山遗址博物馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.47353,
+          22.717998
+        ]
+      },
+      "address": "茶泉大道201-2号",
+      "phone": "0771-2236205",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF8DML3",
+      "name": "广西民族村",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.40236,
+          22.77484
+        ]
+      },
+      "address": "津头街道津头街道青秀山管理委员会青环路11号广西民族博物馆内",
+      "phone": "0771-2024599",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030567C",
+      "name": "青秀山风景区中泰南宁孔敬友谊园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.394905,
+          22.785636
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030567A",
+      "name": "水月庵",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.3873,
+          22.782385
+        ]
+      },
+      "address": "青山路19青秀山风景区(西南角)",
+      "phone": "0771-2114575",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLB0F2D",
+      "name": "青秀山-竹园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.407777,
+          22.785303
+        ]
+      },
+      "address": "青秀山风景区东区内",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF4FWEX",
+      "name": "凤岭摩天轮",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.397694,
+          22.821959
+        ]
+      },
+      "address": "云景路25号凤岭儿童公园内",
+      "phone": "0771-5775578;0771-5776691",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGWRPK9",
+      "name": "广西珍贵树种展示园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388213,
+          22.789911
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UMP4",
+      "name": "青秀山风景区-状元泉",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.384213,
+          22.789574
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UNES",
+      "name": "青秀山风景区-步云门",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.38965,
+          22.782229
+        ]
+      },
+      "address": "青秀山风景区内(西南角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UN18",
+      "name": "广西学生军抗日烈士纪念碑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.381955,
+          22.790505
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "纪念馆"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL9IVUC",
+      "name": "印度尼西亚风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.414687,
+          22.761564
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAOLBXV3",
+      "name": "上九养生",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.371619,
+          22.823537
+        ]
+      },
+      "address": "南湖街道祥宾路居民一区12-8栋2楼",
+      "phone": "13397713369",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.1,
+      "price_level": "168.00",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0IDRUMS4S",
+      "name": "沙江河湿地公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.360582,
+          22.839001
+        ]
+      },
+      "address": "长堽路161-1号",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KB75JTG1",
+      "name": "南宁人民公园九曲桥",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.328536,
+          22.825519
+        ]
+      },
+      "address": "民生街道民生街道人民东路1号南宁市人民公园(西南角)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUB7P8AE",
+      "name": "四季花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.353763,
+          22.805574
+        ]
+      },
+      "address": "双拥路1号南湖公园内(东侧)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0HBGDFAD5",
+      "name": "青秀山沿墙三角梅观赏带",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.372842,
+          22.785612
+        ]
+      },
+      "address": "青环青山路口公交站附近",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGF4DNW",
+      "name": "狮山公园红豆谷主题乐园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.339513,
+          22.858563
+        ]
+      },
+      "address": "朝阳街道邕武路4-1号狮山公园西侧门",
+      "phone": "0771-3317173",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305556",
+      "name": "邓颖超纪念馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320316,
+          22.813455
+        ]
+      },
+      "address": "三街两巷民族大道37号",
+      "phone": "0771-2865141",
+      "tags": [
+        "风景名胜",
+        "纪念馆"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL2KQIB",
+      "name": "鬼屋",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.332016,
+          22.827151
+        ]
+      },
+      "address": "人民东路1-1号(南宁市人民公园内)广西自然博物馆内",
+      "phone": "13878793000",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0H6T452MX",
+      "name": "青秀山东区草坪",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.40646,
+          22.787107
+        ]
+      },
+      "address": "青秀山风景区东区",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAKHJ3SP",
+      "name": "骠国乐",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.411381,
+          22.763202
+        ]
+      },
+      "address": "滨江路方特东盟神画",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL1JM07",
+      "name": "伴你飞翔",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.41338,
+          22.765782
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF4HS55",
+      "name": "南宁动物园-熊园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.266954,
+          22.834061
+        ]
+      },
+      "address": "大化路南宁动物园(西南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0L2XDXXLS",
+      "name": "南湖公园九孔桥",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.349335,
+          22.805335
+        ]
+      },
+      "address": "双拥路1号南湖公园内(西侧)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGDHXJK",
+      "name": "假日都市景点",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.370204,
+          22.805307
+        ]
+      },
+      "address": "汇春路与越秀立交桥交叉口西南100米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场|风景名胜",
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UMQX",
+      "name": "十二生肖园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.377408,
+          22.790494
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0GUJ1TUSZ",
+      "name": "邕江北岸公园-西区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.366927,
+          22.783567
+        ]
+      },
+      "address": "荔滨大道南",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH1LPD4",
+      "name": "南宁民歌湖国际音乐小镇A区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.374394,
+          22.809692
+        ]
+      },
+      "address": "金浦路民歌湖国际音乐小镇",
+      "phone": "0771-5582835",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFG21WU2",
+      "name": "南宁动物园-鹦鹉园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.27075,
+          22.836249
+        ]
+      },
+      "address": "大学东路与科园大道交叉口西200米",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UMT6",
+      "name": "箫台",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.40009,
+          22.785998
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区(东南角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWSQN8",
+      "name": "荷花池",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39181,
+          22.783182
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区(西南角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFY2U54",
+      "name": "青秀山风景区-友谊长廊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.373672,
+          22.791974
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXK6VB",
+      "name": "青秀山风景区-观音禅寺-鼓楼",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.395556,
+          22.788525
+        ]
+      },
+      "address": "雨林路与凤凰路交叉口北200米",
+      "phone": "0771-2114576",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKWUZZ6",
+      "name": "丛林飞龙",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.418889,
+          22.762893
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL2FTQB",
+      "name": "寻找鱼尾狮",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.414958,
+          22.765123
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKYE690",
+      "name": "马六甲勇士",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417982,
+          22.761575
+        ]
+      },
+      "address": "青环路66号(方特东盟神画内)",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL809BG",
+      "name": "老挝风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.416303,
+          22.761504
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLAEKB7",
+      "name": "南宁方特东盟神画-拉玛传奇",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.416474,
+          22.762221
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHO4RVE",
+      "name": "树葡萄庄园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.218347,
+          22.591036
+        ]
+      },
+      "address": "妞妞的家宠物庄园东南侧",
+      "phone": "13878832269",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVJN9C",
+      "name": "长颈鹿",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265066,
+          22.833446
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWALM5",
+      "name": "白虎",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.266495,
+          22.833393
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVPZGX",
+      "name": "鳄鱼湖",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.267574,
+          22.834355
+        ]
+      },
+      "address": "大学东路3号南宁动物园内",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0K1YMD2XT",
+      "name": "南宁动物园-蛇园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269821,
+          22.835559
+        ]
+      },
+      "address": "大学东路与科园大道交叉口西南140米",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH87YVA",
+      "name": "贤宾湖公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.370342,
+          22.82949
+        ]
+      },
+      "address": "滨湖路",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGF08Q5",
+      "name": "南湖小区中心花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.337919,
+          22.799641
+        ]
+      },
+      "address": "桃源路北150米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园广场"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF04L0J",
+      "name": "石门公园-森林公园杨桃园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388984,
+          22.809632
+        ]
+      },
+      "address": "津头街道津头街道民族大道118号石门森林公园",
+      "phone": "0771-5511962",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303074MM",
+      "name": "世纪花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.348558,
+          22.796037
+        ]
+      },
+      "address": "津头街道双拥路22号",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL19RRG",
+      "name": "湖心亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329528,
+          22.825036
+        ]
+      },
+      "address": "人民东路1号南宁市人民公园内(南侧)",
+      "phone": "0771-5620468",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGLLPHZ",
+      "name": "香花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39357,
+          22.78575
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHW6WXJ",
+      "name": "青秀山风景区-观音禅寺-大雄宝殿",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.396022,
+          22.788241
+        ]
+      },
+      "address": "雨林路与凤凰路交叉口东北180米",
+      "phone": "0771-2114576",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKUXIJY",
+      "name": "南宁方特东盟神画-海盗大冒险",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417856,
+          22.762233
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKX8OEH",
+      "name": "马尼拉",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.414599,
+          22.765788
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL73JAN",
+      "name": "相约下龙湾",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.419913,
+          22.764068
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKX8MCP",
+      "name": "七彩之旅",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.420281,
+          22.762085
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL2506F",
+      "name": "南宁方特东盟神画-雨林探险",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417147,
+          22.762764
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKX9BEA",
+      "name": "极地快车",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413764,
+          22.764384
+        ]
+      },
+      "address": "南宁方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF49BO0",
+      "name": "南宁动物园主题游乐园-吃奶鱼",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.26661,
+          22.83705
+        ]
+      },
+      "address": "南宁动物园(西北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHCVSQ4",
+      "name": "南宁动物园-海洋动物表演场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265265,
+          22.835794
+        ]
+      },
+      "address": "大化路8-1号附近",
+      "phone": "0771-3213932",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030302AO4",
+      "name": "南宁市城市广场管理处滨湖广场办公室",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.362717,
+          22.815084
+        ]
+      },
+      "address": "民族大道(南湖地铁站B1口步行270米)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园广场"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUBRV5M7",
+      "name": "菩提园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.355289,
+          22.806893
+        ]
+      },
+      "address": "双拥路1号南湖公园(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGDFYG6",
+      "name": "凤凰林绿地",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329588,
+          22.813386
+        ]
+      },
+      "address": "新民立交桥东北面",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH2MVO4",
+      "name": "南宁市桃村路小游园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.354193,
+          22.82255
+        ]
+      },
+      "address": "桃村路与麻村路交叉口南40米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWPNLL",
+      "name": "兜兰花瀑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.394425,
+          22.792112
+        ]
+      },
+      "address": "凤岭南路6-6青秀山旅游风景区",
+      "phone": "0771-5560611",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVLEIQ",
+      "name": "亚洲象",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.268799,
+          22.832777
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(南侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXNAIY",
+      "name": "南宁动物园-浣熊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.267689,
+          22.835157
+        ]
+      },
+      "address": "大学东路3号南宁动物园内",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAXRYZV4",
+      "name": "南湖公园月季园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.358409,
+          22.807831
+        ]
+      },
+      "address": "双拥路1号南湖公园(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFE45A6",
+      "name": "南宁市南湖公园-盆景园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.351699,
+          22.80386
+        ]
+      },
+      "address": "津头街道双拥路11号",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0G14BCDNP",
+      "name": "樱花秀坪",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388684,
+          22.804914
+        ]
+      },
+      "address": "民族大道118号石门公园(东南角)",
+      "phone": "0771-5511962",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWR9R5",
+      "name": "阳光草场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.398715,
+          22.822423
+        ]
+      },
+      "address": "月湾路1号(凤岭儿童公园内)凤岭儿童公园内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0JRNZWS1Z",
+      "name": "大禹大明山昆虫馆科普研学接待中心",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.610278,
+          23.424053
+        ]
+      },
+      "address": "大丰镇林安路锦绣园小区4号门1-101门店",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFIWFZVT",
+      "name": "侗族风雨桥",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.401674,
+          22.775184
+        ]
+      },
+      "address": "青环路11号民族博物馆广西民族村内(西北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWRKI2",
+      "name": "邀月观阑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.382475,
+          22.792146
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西北角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL0U1UR",
+      "name": "南宁方特东盟神画-空中飞舞",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.418754,
+          22.763409
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL6PUTC",
+      "name": "塔銮圣典",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.416562,
+          22.760739
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0K1DKC7YN",
+      "name": "方特东南亚泼水节(暂停开放)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320696,
+          22.76104
+        ]
+      },
+      "address": "五象大道104号",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF448XP",
+      "name": "南宁动物园-海豚跳跃",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265568,
+          22.836836
+        ]
+      },
+      "address": "大学西路3号南宁动物园(西北角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0MARD47XF",
+      "name": "猩猩馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.267953,
+          22.836133
+        ]
+      },
+      "address": "大学东路3号(动物园地铁站C口步行370米)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LD39P4VP",
+      "name": "萌宠鹦鹉乐园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.332035,
+          22.826632
+        ]
+      },
+      "address": "民生街道民生街道人民东路1号南宁市人民公园(东南角)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFF4FL6F",
+      "name": "南宁动物园-两栖爬行馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269837,
+          22.835567
+        ]
+      },
+      "address": "大学东路与科园大道交叉口西340米",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVOVB6",
+      "name": "南宁动物园-河马",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269632,
+          22.833324
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFH1GI5R",
+      "name": "金花茶公园-―茶花苑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35296,
+          22.818219
+        ]
+      },
+      "address": "葛村路与东宝路交叉口东南120米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUB7WFGW",
+      "name": "桃花园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.341096,
+          22.831461
+        ]
+      },
+      "address": "长兴路与金牛桥路交叉口南20米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFIXYMQV",
+      "name": "石门公园-森林保健区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385439,
+          22.809614
+        ]
+      },
+      "address": "民族大道118号石门公园内(北侧)",
+      "phone": "0771-5511962;0771-5557962",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFIZP3FI",
+      "name": "瑶族竹楼",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.401958,
+          22.775845
+        ]
+      },
+      "address": "青环路11号民族博物馆广西民族村内(北侧)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWS2HF",
+      "name": "青秀山风景区东盟博览会纪念林",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37807,
+          22.791182
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHOXB63",
+      "name": "铜鼓音乐台",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.372899,
+          22.792209
+        ]
+      },
+      "address": "风岭南路1号青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFI1MSBF",
+      "name": "玉米蛇",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.27238,
+          22.835585
+        ]
+      },
+      "address": "大学东路与科园大道交叉口西南120米",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0L66GGA7R",
+      "name": "花雨湖生态休闲旅游区百鸟园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.738004,
+          22.764234
+        ]
+      },
+      "address": "花雨湖生态休闲旅游区内(东南角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAV12FZ0",
+      "name": "宠物公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.297149,
+          22.864648
+        ]
+      },
+      "address": "北京街与杭州街交叉口东南80米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0M6TD3M0O",
+      "name": "清心亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35696,
+          22.80905
+        ]
+      },
+      "address": "双拥路1号南湖公园(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030UNEP",
+      "name": "青秀水幕电影综合水景",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.357057,
+          22.807396
+        ]
+      },
+      "address": "双拥路1号南湖公园内(东北角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUFCWXV7",
+      "name": "抗战胜利纪念雕塑",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.685595,
+          23.090393
+        ]
+      },
+      "address": "昆仑镇昆仑关战役博物馆内(东侧)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "纪念馆"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXMOU5",
+      "name": "慈母亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.383765,
+          22.790485
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西北角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFM1PV62",
+      "name": "青秀山风景区洞虚馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.387129,
+          22.782096
+        ]
+      },
+      "address": "天池环路",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKULZQI",
+      "name": "欢乐跳跳跳",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412597,
+          22.76391
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL9QHKJ",
+      "name": "东盟文化博览园-柬埔寨风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412525,
+          22.762785
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKX61HC",
+      "name": "东盟文化博览园-万塔之城",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.411225,
+          22.762842
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0IK47ST9D",
+      "name": "广西一鹿天下鹿园谷梅花鹿生态养殖示范基地",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.1247,
+          23.062764
+        ]
+      },
+      "address": "宁武镇建丰村丰音屯水库",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUBRT3B2",
+      "name": "昆虫馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.312236,
+          22.797929
+        ]
+      },
+      "address": "平西路与星光大道辅路交叉口东80米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园广场"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVL5PS",
+      "name": "南宁动物园-赤猴",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.268236,
+          22.836373
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(北侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXOW7N",
+      "name": "台湾象草",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.284569,
+          22.852199
+        ]
+      },
+      "address": "大学路100号广西大学广西大学-动物科学技术学院教学科研基地内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXPAYB",
+      "name": "鸳鸯湖",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265493,
+          22.834367
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLASR38",
+      "name": "古堡惊魂",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.348107,
+          22.80289
+        ]
+      },
+      "address": "北岸环湖路南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B03030VFMT",
+      "name": "南宁市金花茶公园-邀月廊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.356819,
+          22.819107
+        ]
+      },
+      "address": "金花茶公园",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUFC9NIT",
+      "name": "巴洛克故事博物馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.338366,
+          22.818464
+        ]
+      },
+      "address": "东葛路辅路与思贤路交叉口西160米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305KWX",
+      "name": "邕宁电报局旧址",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321521,
+          22.810415
+        ]
+      },
+      "address": "民生街道明德街55号广西电信博物馆附近",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFI4LTYF",
+      "name": "民族会馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402924,
+          22.77575
+        ]
+      },
+      "address": "青环路11号民族博物馆广西民族村内(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL111ZM",
+      "name": "南宁孔庙-棂星门",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392996,
+          22.777085
+        ]
+      },
+      "address": "青环路南宁孔庙博物馆",
+      "phone": "0771-5531030",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWRST7",
+      "name": "青秀山风景区-相思亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388198,
+          22.788676
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区内(西北角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0G1PYIT94",
+      "name": "丛林大转盘",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417516,
+          22.763815
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL6Z765",
+      "name": "吉吉快车",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417004,
+          22.762389
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKZUVZ1",
+      "name": "漫谷水寨",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.419463,
+          22.761227
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVNIUO",
+      "name": "南宁动物园-水獭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265381,
+          22.83675
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西北角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0GUKCE38B",
+      "name": "鉴水廊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.353013,
+          22.809912
+        ]
+      },
+      "address": "双拥路1号南湖公园(北侧)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHU4YG8",
+      "name": "民族文物苑-侗寨(装修中)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.334819,
+          22.811317
+        ]
+      },
+      "address": "古城路21-7号民族文物苑(西南角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWRH9U",
+      "name": "大士阁",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39561,
+          22.788268
+        ]
+      },
+      "address": "青秀山顶万寿观音寺内",
+      "phone": "0771-2114576",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL24JXF",
+      "name": "旋转小花杯",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413924,
+          22.762219
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLEEUWY",
+      "name": "光叶合欢",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412652,
+          22.765035
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKZMOCM",
+      "name": "太空飞梭(暂停开放)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417525,
+          22.764015
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFK8B81H",
+      "name": "手划船",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.349151,
+          22.80283
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LRXC1QG8",
+      "name": "广西大健康购物公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.369888,
+          22.813787
+        ]
+      },
+      "address": "金湖北路与桂景巷交叉口东南80米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园广场"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFGC0N5O",
+      "name": "黑衣壮民居",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402504,
+          22.77517
+        ]
+      },
+      "address": "青环路11号广西民族博物馆",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0M6M7VEAG",
+      "name": "粉黛花海",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.475506,
+          22.718094
+        ]
+      },
+      "address": "茶泉大道201-2号顶蛳山遗址博物馆",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL2UKNS",
+      "name": "横州市海棠公园-怀古亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.259347,
+          22.677505
+        ]
+      },
+      "address": "淮海路与西津路交叉路口往东约150米(横州市博物馆)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0MBYD51HL",
+      "name": "花果山漂流",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33098,
+          22.826059
+        ]
+      },
+      "address": "广西自然博物馆附近",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXNZ2J",
+      "name": "青秀山风景区-许愿桃林",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.399988,
+          22.789527
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL0LCIW",
+      "name": "甜蜜小熊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417426,
+          22.763523
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL1B3I4",
+      "name": "尖叫小摆锤",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413288,
+          22.763798
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL18MEK",
+      "name": "小小飞行员",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417489,
+          22.763207
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFWR85H",
+      "name": "广场鸽舍",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.330798,
+          22.813569
+        ]
+      },
+      "address": "民族大道49-2号民族广场",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXOT96",
+      "name": "印度羚",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.27041,
+          22.832921
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVIQ1S",
+      "name": "东方白鹳",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.270285,
+          22.833735
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUBRTY46",
+      "name": "雷锋雕像",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.351164,
+          22.80436
+        ]
+      },
+      "address": "双拥路1号南湖公园",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJRXFHH",
+      "name": "小火车",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.348394,
+          22.802705
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL24X1L",
+      "name": "慈云精舍",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402835,
+          22.775208
+        ]
+      },
+      "address": "广西民族博物馆内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKWGSUV",
+      "name": "泰国风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417101,
+          22.761914
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL215D5",
+      "name": "疯狂草帽",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.418548,
+          22.762534
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXK61L",
+      "name": "橙翅亚马逊鹦鹉",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.270689,
+          22.835807
+        ]
+      },
+      "address": "大学东路与科园大道交叉口西260米",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0J0RPHW2P",
+      "name": "媛媛民宿(广西大学动物园店)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.303363,
+          22.847783
+        ]
+      },
+      "address": "秀灵路东五里与友爱路西三巷交叉口北300米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJ9A6QE",
+      "name": "飞行塔",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.348197,
+          22.802723
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXNV1R",
+      "name": "棕影廊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39113,
+          22.78307
+        ]
+      },
+      "address": "棕榈路与青秀山步道交叉口东南40米",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWRHCA",
+      "name": "沐霞亭",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.390808,
+          22.782399
+        ]
+      },
+      "address": "凤岭南路6-6号青秀山风景区(西南角)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHXOOVU",
+      "name": "榜眼轩",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.384224,
+          22.789467
+        ]
+      },
+      "address": "青秀山风景区内(西侧)",
+      "phone": "0771-5828923",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKVCY4F",
+      "name": "花轮转转转",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413773,
+          22.764167
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUFC8DQA",
+      "name": "犀鸟",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.259306,
+          22.896274
+        ]
+      },
+      "address": "新际路69号龙门水都风景区内(东侧)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "动物园"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVK81E",
+      "name": "双峰驼",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.264807,
+          22.833551
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LG9BS4DV",
+      "name": "广西大学民宿(广西大学/动物园二店)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.290681,
+          22.829801
+        ]
+      },
+      "address": "明秀西路122号碧园商业广场",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFI4EWLJ",
+      "name": "壮族干栏民居",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402916,
+          22.775742
+        ]
+      },
+      "address": "青环路11号民族博物馆广西民族村内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFI9YH0N",
+      "name": "太极轩",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.401268,
+          22.775295
+        ]
+      },
+      "address": "青环路11号民族博物馆广西民族村内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL2UJ40",
+      "name": "新加坡风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.41458,
+          22.764646
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVLEN0",
+      "name": "蜘蛛猴",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.268469,
+          22.834995
+        ]
+      },
+      "address": "大学东路3号南宁动物园内",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0MDSXJG2U",
+      "name": "凤岭体育公园",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.400075,
+          22.833575
+        ]
+      },
+      "address": "银杉路与佛子岭路交叉口北160米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUFCRUK6",
+      "name": "博物馆东广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.685946,
+          23.090803
+        ]
+      },
+      "address": "昆仑关旅游风景区(东南角)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFLALZV3",
+      "name": "文莱风情区",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.42012,
+          22.761968
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFI1NO81",
+      "name": "灰冠鹤",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269913,
+          22.833907
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVHCJV",
+      "name": "珠颈斑鸠",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.27135,
+          22.834119
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVN95J",
+      "name": "南宁动物园-费氏情侣鹦鹉",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.270671,
+          22.835548
+        ]
+      },
+      "address": "大学东路73号南宁动物园内(东侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LU4CSBZE",
+      "name": "非遗技艺",
+      "category": "attraction",
+      "sub_category": "科教文化服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.357546,
+          22.804245
+        ]
+      },
+      "address": "南湖名都广场东北门旁",
+      "phone": "",
+      "tags": [
+        "科教文化场所",
+        "科教文化场所|风景名胜",
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHE316L",
+      "name": "南宁三中休闲广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35768,
+          22.800454
+        ]
+      },
+      "address": "南湖街道青山路5号",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFKDVMB8",
+      "name": "南宁孔庙-名宦祠",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393505,
+          22.777689
+        ]
+      },
+      "address": "青环路南宁孔庙博物馆",
+      "phone": "0771-5531030",
+      "tags": [
+        "风景名胜",
+        "寺庙道观"
+      ],
+      "rating": 2.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHWPQVZ",
+      "name": "南宁动物园-鸸鹋",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.270455,
+          22.833014
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0MB5BJUC9",
+      "name": "中山公园-动物馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.83432,
+          23.24271
+        ]
+      },
+      "address": "宾州镇中山公园(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LG0L6QPA",
+      "name": "董存瑞雕像",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.351065,
+          22.804246
+        ]
+      },
+      "address": "双拥路1号南湖公园",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0G1GLO653",
+      "name": "礼门",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393379,
+          22.777345
+        ]
+      },
+      "address": "青环路南宁孔庙博物馆",
+      "phone": "0771-5531030",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0G1G9QKWA",
+      "name": "南宁孔庙博物馆-大成门",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393325,
+          22.777775
+        ]
+      },
+      "address": "南宁孔庙博物馆北侧60米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LAKXPYIT",
+      "name": "拾趣廊",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.349283,
+          22.80324
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LGRUAS3W",
+      "name": "元气集",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.369353,
+          22.816756
+        ]
+      },
+      "address": "文信路与金湖北路交叉口西100米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0LK9Z9TGJ",
+      "name": "南宁方特东盟神画-原始部落舞台",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417265,
+          22.763334
+        ]
+      },
+      "address": "青环路66号南宁方特东盟神画内(东侧)",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVO9FP",
+      "name": "藏酋猴",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.266544,
+          22.83423
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVLMVK",
+      "name": "丹顶鹤",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269578,
+          22.833265
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(东南角)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0H6D5AKA5",
+      "name": "幸运拉线",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413037,
+          22.76393
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFHVNLJI",
+      "name": "熊猴",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.266553,
+          22.83408
+        ]
+      },
+      "address": "大学东路3号南宁动物园内(西侧)",
+      "phone": "0771-3213932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KUFC29NH",
+      "name": "博物馆南广场",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.685097,
+          23.09047
+        ]
+      },
+      "address": "昆仑镇昆仑关战役博物馆",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 2.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KRNZFAE6",
+      "name": "火枪手",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413074,
+          22.763915
+        ]
+      },
+      "address": "青环路66号南宁方特东盟神画",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFJ9A5FZ",
+      "name": "逍遥水母",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.34843,
+          22.802812
+        ]
+      },
+      "address": "双拥路1号南湖公园(西南角)",
+      "phone": "0771-5324932",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL19OX1",
+      "name": "贪吃暴龙",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413001,
+          22.763847
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL5B2EH",
+      "name": "滚球入洞",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412974,
+          22.763929
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFK8I41T",
+      "name": "茶聊斋",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.269392,
+          22.839382
+        ]
+      },
+      "address": "动物园地铁站D口步行270米",
+      "phone": "13807807106",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0JUMZ91EG",
+      "name": "流云民宿(南宁南湖公园医科大学青竹立交地铁站店)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.34649,
+          22.79648
+        ]
+      },
+      "address": "河堤路与双拥路东一巷交叉口东100米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 2.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0MDOUW4SN",
+      "name": "吕仁雕像",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.355985,
+          22.807456
+        ]
+      },
+      "address": "双拥路1号南湖公园内(东北角)",
+      "phone": "",
+      "tags": [
+        "风景名胜",
+        "风景名胜"
+      ],
+      "rating": 2.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFL0E6BX",
+      "name": "飞镖高手",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412965,
+          22.763871
+        ]
+      },
+      "address": "青环路66号方特东盟神画内",
+      "phone": "0771-5495888",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 1.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0KR77N19T",
+      "name": "西早的民宿(南宁广西大学动物园新秀公园地铁站店)",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.286323,
+          22.830227
+        ]
+      },
+      "address": "西耐路与西耐路西一里交叉口东南160米",
+      "phone": "",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 1.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0303054CD",
+      "name": "广西壮族自治区烈士陵园",
+      "category": "attraction",
+      "sub_category": "生活服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.379977,
+          22.847389
+        ]
+      },
+      "address": "长堽路256号",
+      "phone": "0771-5611886",
+      "tags": [
+        "丧葬设施",
+        "陵园|风景名胜",
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B030305SXG",
+      "name": "昆仑关战役博物馆",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.685143,
+          23.090505
+        ]
+      },
+      "address": "昆仑镇",
+      "phone": "0771-2856466",
+      "tags": [
+        "风景名胜",
+        "红色景区"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_attraction_B0FFFO6UKI",
+      "name": "南湖游船码头",
+      "category": "attraction",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.35028,
+          22.804563
+        ]
+      },
+      "address": "津头街道津头街道双拥路1号南湖公园",
+      "phone": "0771-5775515",
+      "tags": [
+        "风景名胜相关",
+        "旅游景点"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    }
+  ]
+}

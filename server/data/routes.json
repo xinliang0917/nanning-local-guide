@@ -1,0 +1,254 @@
+{
+  "category": "route",
+  "total": 6,
+  "updated_at": "2025-06",
+  "list": [
+    {
+      "id": "route_food_01",
+      "name": "老友粉一日寻味之旅",
+      "emoji": "🍜",
+      "color": "#FFF3E0",
+      "duration": "1天",
+      "category": "food",
+      "tags": [
+        "美食",
+        "老友粉",
+        "经典"
+      ],
+      "description": "品尝南宁最正宗的老友粉，从早市到夜市，体验南宁人的一天。从舒记的浓郁汤底开始，到中山路的夜宵收尾，全程被酸辣鲜香包围。",
+      "tips": "建议早上从舒记开始，下午逛水街，晚上去中山路吃夜宵。",
+      "stops": [
+        {
+          "name": "舒记老友粉（七星路店）",
+          "duration": "45min",
+          "order": 1
+        },
+        {
+          "name": "共一老友粉",
+          "duration": "40min",
+          "order": 2
+        },
+        {
+          "name": "生榨米粉（水街店）",
+          "duration": "30min",
+          "order": 3
+        },
+        {
+          "name": "双孖井炖品",
+          "duration": "30min",
+          "order": 4
+        },
+        {
+          "name": "中山路夜市",
+          "duration": "2h",
+          "order": 5
+        },
+        {
+          "name": "复记老友粉（中山路店）",
+          "duration": "40min",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "route_classic_01",
+      "name": "南宁经典一日游",
+      "emoji": "🏛️",
+      "color": "#E8F5E9",
+      "duration": "1天",
+      "category": "mixed",
+      "tags": [
+        "经典",
+        "综合",
+        "必去"
+      ],
+      "description": "南宁最经典的游玩路线，浓缩了自然风光、民族文化、城市繁华和美食体验，一天之内感受南宁的精髓。",
+      "tips": "建议上午去青秀山，中午在万象城吃饭，下午逛博物馆，晚上去中山路。",
+      "stops": [
+        {
+          "name": "青秀山风景区",
+          "duration": "3h",
+          "order": 1
+        },
+        {
+          "name": "南宁万象城",
+          "duration": "1.5h",
+          "order": 2
+        },
+        {
+          "name": "广西民族博物馆",
+          "duration": "1.5h",
+          "order": 3
+        },
+        {
+          "name": "邕江夜游",
+          "duration": "1.5h",
+          "order": 4
+        },
+        {
+          "name": "中山路夜市",
+          "duration": "2h",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "route_nature_01",
+      "name": "自然生态半日游",
+      "emoji": "🌿",
+      "color": "#E3F2FD",
+      "duration": "半日",
+      "category": "attraction",
+      "tags": [
+        "自然",
+        "公园",
+        "休闲"
+      ],
+      "description": "逃离城市喧嚣，漫步南宁的绿色空间。从城市绿肺青秀山到湖边漫步南湖，最后以邕江夜景收尾。",
+      "tips": "下午出发最合适，傍晚在南湖看日落，晚上坐邕江游船。",
+      "stops": [
+        {
+          "name": "青秀山风景区",
+          "duration": "2.5h",
+          "order": 1
+        },
+        {
+          "name": "石门森林公园",
+          "duration": "1h",
+          "order": 2
+        },
+        {
+          "name": "南湖公园",
+          "duration": "1h",
+          "order": 3
+        },
+        {
+          "name": "邕江夜游",
+          "duration": "1.5h",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "route_night_01",
+      "name": "南宁夜市美食之旅",
+      "emoji": "🌙",
+      "color": "#FCE4EC",
+      "duration": "一晚",
+      "category": "food",
+      "tags": [
+        "夜市",
+        "美食",
+        "夜生活"
+      ],
+      "description": "南宁的夜晚属于美食。从中山路的人声鼎沸到建政路的本地味道，一路吃遍南宁最接地气的夜市小吃。",
+      "tips": "建议晚上6点出发，中山路吃7分饱，建政路继续扫街，最后以炖品收尾。",
+      "stops": [
+        {
+          "name": "中山路夜市",
+          "duration": "2.5h",
+          "order": 1
+        },
+        {
+          "name": "南国街烧烤",
+          "duration": "1.5h",
+          "order": 2
+        },
+        {
+          "name": "建政路夜市",
+          "duration": "2h",
+          "order": 3
+        },
+        {
+          "name": "双孖井炖品",
+          "duration": "30min",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "route_culture_01",
+      "name": "文化探索之旅",
+      "emoji": "📚",
+      "color": "#F3E5F5",
+      "duration": "1天",
+      "category": "attraction",
+      "tags": [
+        "文化",
+        "博物馆",
+        "历史"
+      ],
+      "description": "深入探索南宁的历史文化，从博物馆的珍贵文物到古色古香的历史街区，感受南宁的文化底蕴。",
+      "tips": "注意博物馆周一闭馆，建议周二至周五前往。",
+      "stops": [
+        {
+          "name": "广西壮族自治区博物馆",
+          "duration": "2h",
+          "order": 1
+        },
+        {
+          "name": "广西民族博物馆",
+          "duration": "2h",
+          "order": 2
+        },
+        {
+          "name": "南宁孔庙",
+          "duration": "1h",
+          "order": 3
+        },
+        {
+          "name": "三街两巷历史文化街区",
+          "duration": "1.5h",
+          "order": 4
+        },
+        {
+          "name": "广西美术馆",
+          "duration": "1.5h",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "route_shopping_01",
+      "name": "购物休闲一日游",
+      "emoji": "🛍️",
+      "color": "#FFF8E1",
+      "duration": "1天",
+      "category": "shopping",
+      "tags": [
+        "购物",
+        "商圈",
+        "都市"
+      ],
+      "description": "从南宁最繁华的商圈到最有味道的历史街区，买买买之外也能感受南宁的城市变迁。",
+      "tips": "万象城偏高端的品牌，朝阳商圈更适合大众消费。",
+      "stops": [
+        {
+          "name": "南宁万象城",
+          "duration": "2h",
+          "order": 1
+        },
+        {
+          "name": "航洋国际购物中心",
+          "duration": "1.5h",
+          "order": 2
+        },
+        {
+          "name": "朝阳商圈",
+          "duration": "2h",
+          "order": 3
+        },
+        {
+          "name": "三街两巷历史文化街区",
+          "duration": "1.5h",
+          "order": 4
+        },
+        {
+          "name": "中山路水街",
+          "duration": "1h",
+          "order": 5
+        }
+      ]
+    }
+  ]
+}

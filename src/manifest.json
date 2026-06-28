@@ -1,0 +1,23 @@
+﻿{
+  "name": "南宁地陪",
+  "appid": "",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "description": "南宁地陪 - 发现南宁好吃好玩",
+  "uni-app": {
+    "usingComponents": true,
+    "uniStatistics": {
+      "enable": false
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "permission": {
+      "scope.userLocation": {
+        "desc": "你的位置信息将用于推荐附近的好去处"
+      }
+    },
+    "requiredPrivateInfos": ["getLocation"]
+  },
+  "vueVersion": "3"
+}

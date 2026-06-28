@@ -1,0 +1,7881 @@
+{
+  "category": "shopping",
+  "total": 303,
+  "updated_at": "2025-06",
+  "list": [
+    {
+      "id": "poi_shopping_B03030TLBL",
+      "name": "南宁万象城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392882,
+          22.811612
+        ]
+      },
+      "address": "民族大道136号",
+      "phone": "0771-5589898",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFG9NETZ",
+      "name": "万达广场(南宁江南店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313547,
+          22.789868
+        ]
+      },
+      "address": "亭洪路48-1号万达广场(江南店)",
+      "phone": "0771-3386560",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303057DM",
+      "name": "会展航洋城",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385045,
+          22.813863
+        ]
+      },
+      "address": "民族大道131号(会展中心地铁站D口旁)",
+      "phone": "0771-5883888",
+      "tags": [
+        "楼宇",
+        "商务写字楼"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFG4LJD0",
+      "name": "朝阳广场",
+      "category": "shopping",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321142,
+          22.819149
+        ]
+      },
+      "address": "人民东路73号(朝阳广场地铁站D口步行60米)",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "城市广场"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0ID7CG22L",
+      "name": "格菲南宁朝阳广场南湖公园酒店",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33885,
+          22.806857
+        ]
+      },
+      "address": "星湖路21号",
+      "phone": "0771-5617069",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LKDCNVIP",
+      "name": "全季酒店(南宁朝阳广场三街两巷店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.315827,
+          22.814064
+        ]
+      },
+      "address": "解放路1号",
+      "phone": "0771-2219780;18277159998",
+      "tags": [
+        "住宿服务相关",
+        "住宿服务相关"
+      ],
+      "rating": 4.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFS2JUU",
+      "name": "南宁安吉万达广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.291628,
+          22.869635
+        ]
+      },
+      "address": "高新大道55号",
+      "phone": "0771-2771688;0771-5559555",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030U8KX",
+      "name": "万达广场(青秀店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.370451,
+          22.83041
+        ]
+      },
+      "address": "东葛路延长线118号(东葛滨湖路口)",
+      "phone": "0771-2501188",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF9QHIO",
+      "name": "万达茂(南宁店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.432172,
+          22.767422
+        ]
+      },
+      "address": "良堤路6号",
+      "phone": "0771-5652650",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H0OAX4UX",
+      "name": "杉杉奥特莱斯购物广场·南宁店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.250033,
+          22.820367
+        ]
+      },
+      "address": "周屋街与仁乡路交叉口东南200米",
+      "phone": "0771-8055517",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFI1GHZD",
+      "name": "吾悦广场(南宁兴宁店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.36885,
+          22.870164
+        ]
+      },
+      "address": "金川路7号",
+      "phone": "0771-8065355;13657813088;13737102090;17758665073",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HAD7F11C",
+      "name": "南宁蓝鲸世界",
+      "category": "shopping",
+      "sub_category": "体育休闲服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.307708,
+          22.769344
+        ]
+      },
+      "address": "金凯路8号",
+      "phone": "0771-5616676;0771-5686600;19163725426",
+      "tags": [
+        "影剧院",
+        "电影院|购物服务",
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0IKA7SDT4",
+      "name": "万茂广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.286294,
+          22.832104
+        ]
+      },
+      "address": "大学东路35-72号",
+      "phone": "0771-8013636",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0G12CL2K4",
+      "name": "南宁华丰城爱琴海城市广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.42266,
+          22.813681
+        ]
+      },
+      "address": "民族大道181号",
+      "phone": "0771-5611588;19378409991",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFKS680T",
+      "name": "南宁朝阳印象城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322881,
+          22.81458
+        ]
+      },
+      "address": "青云街18号(朝阳广场地铁站G口步行230米)",
+      "phone": "0771-2639636",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHIGYY4",
+      "name": "相思湖购物公园",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.245887,
+          22.839722
+        ]
+      },
+      "address": "西乡塘街道大学东路93号",
+      "phone": "17300088335",
+      "tags": [
+        "商场",
+        "购物中心|购物服务",
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030302QDL",
+      "name": "百盛(西南商都店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320987,
+          22.815199
+        ]
+      },
+      "address": "朝阳路29号(朝阳广场地铁站F口旁)",
+      "phone": "0771-2858588;0771-2877116",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJZN1CM",
+      "name": "南宁首创奥特莱斯",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.412251,
+          22.872108
+        ]
+      },
+      "address": "昆仑大道406号",
+      "phone": "0771-5778088;0771-5822380",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIBA78V",
+      "name": "祖龙ACMALL购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33772,
+          22.724004
+        ]
+      },
+      "address": "玉洞街道银海大道975-1号",
+      "phone": "19914906122",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KA776XOQ",
+      "name": "南宁升喜朝阳里",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317765,
+          22.824245
+        ]
+      },
+      "address": "朝阳路80号(火车站地铁站H口旁)",
+      "phone": "19195682651",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JUJUGHH5",
+      "name": "路桥融创茂",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33901,
+          22.84694
+        ]
+      },
+      "address": "望州路236号路桥融创茂商场负一楼酸品王",
+      "phone": "19114875996",
+      "tags": [
+        "商场",
+        "购物中心|生活服务",
+        "生活服务场所",
+        "生活服务场所"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GU5XXQ4E",
+      "name": "康和城商业广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.289147,
+          23.148822
+        ]
+      },
+      "address": "标营路111号",
+      "phone": "0771-6315155;18269173168",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030547D",
+      "name": "南宁百货大楼",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320096,
+          22.817527
+        ]
+      },
+      "address": "朝阳路39号(朝阳广场地铁站出入口步行50米)",
+      "phone": "0771-3363898",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HUYART5D",
+      "name": "南宁凤岭万达广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.427162,
+          22.81773
+        ]
+      },
+      "address": "高坡岭路3号(百花岭地铁站B口旁)",
+      "phone": "0771-8010380",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJZK9T2",
+      "name": "三街两巷",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319251,
+          22.813351
+        ]
+      },
+      "address": "民族大道37号",
+      "phone": "0771-2817122",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIP0V6O",
+      "name": "步行街广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321421,
+          22.81391
+        ]
+      },
+      "address": "朝阳路9号(朝阳广场地铁站F口步行160米)",
+      "phone": "0771-3360666",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0G1AAYZOC",
+      "name": "西关夜市街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.314562,
+          22.818081
+        ]
+      },
+      "address": "西关路61号",
+      "phone": "0771-3130033",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGB1ZUU",
+      "name": "秀隆商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.30068,
+          22.845524
+        ]
+      },
+      "address": "秀灵路东五里40号附近",
+      "phone": "0771-3924167",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFL8961Z",
+      "name": "南宁万象城会展中心怡程酒店",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.387832,
+          22.812205
+        ]
+      },
+      "address": "民族大道118-3号",
+      "phone": "0771-5305999",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 4.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H10OXY8A",
+      "name": "南宁荟聚(南宁商场宜家家居店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.378028,
+          22.755248
+        ]
+      },
+      "address": "平乐大道12号(广西规划馆地铁站B口旁)",
+      "phone": "0771-2066585",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030796A",
+      "name": "正恒国际广场",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.300226,
+          22.833658
+        ]
+      },
+      "address": "明秀西路111号(广西财经学院对面)",
+      "phone": "0771-2369999",
+      "tags": [
+        "楼宇",
+        "商住两用楼宇"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TQNK",
+      "name": "淡村商贸城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.306717,
+          22.793111
+        ]
+      },
+      "address": "五一东路7号(福建园地铁站B口步行380米)",
+      "phone": "0771-4890342",
+      "tags": [
+        "商场",
+        "普通商场|购物服务",
+        "综合市场",
+        "综合市场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HKZ5TV20",
+      "name": "大唐天城购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322784,
+          22.84586
+        ]
+      },
+      "address": "北湖南路4-15号",
+      "phone": "0771-2818006",
+      "tags": [
+        "商场",
+        "购物中心|购物服务",
+        "超级市场",
+        "超市"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF0DL64",
+      "name": "三祺广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.396695,
+          22.812009
+        ]
+      },
+      "address": "津头街道民族大道146号",
+      "phone": "0771-5688988",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030VF3A",
+      "name": "国贸购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.324084,
+          22.813604
+        ]
+      },
+      "address": "民族共和路口民族大道41号",
+      "phone": "0771-2618888",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFM6QMXY",
+      "name": "航洋国际购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385061,
+          22.813861
+        ]
+      },
+      "address": "南湖街道民族大道131号",
+      "phone": "0771-5883888",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H0YUIHKK",
+      "name": "长虹路万科广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.384587,
+          22.845186
+        ]
+      },
+      "address": "长虹路10号",
+      "phone": "0771-2226186",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030300796",
+      "name": "南宁和平商场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317903,
+          22.817422
+        ]
+      },
+      "address": "人民中路3号",
+      "phone": "13077705956;13481117975;13481662678",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TF02",
+      "name": "荣宝华商城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313884,
+          22.77088
+        ]
+      },
+      "address": "金凯街道江南路223号",
+      "phone": "15177170868",
+      "tags": [
+        "综合市场",
+        "蔬菜市场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030302PX0",
+      "name": "南宁华星·城市奥特莱斯",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.328738,
+          22.806967
+        ]
+      },
+      "address": "新民路4号",
+      "phone": "0771-5588899",
+      "tags": [
+        "商场",
+        "购物中心|商务住宅",
+        "楼宇",
+        "商务写字楼|购物服务",
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GKGS5KK7",
+      "name": "长虹路万科里",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.380336,
+          22.842414
+        ]
+      },
+      "address": "长虹路7号",
+      "phone": "0771-3369866;19195941270",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030U8RC",
+      "name": "华南城4号广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.238787,
+          22.801925
+        ]
+      },
+      "address": "沙井大道仁和路66号",
+      "phone": "0771-4301910",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J3SCAQ5F",
+      "name": "南宁杉杉奥特莱斯购物广场顾客服务中心(杉杉奥特莱斯购物广场·南宁店)",
+      "category": "shopping",
+      "sub_category": "生活服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.249281,
+          22.82055
+        ]
+      },
+      "address": "沙井街道上津路6号南宁杉杉奥特莱斯购物广场三楼A302室",
+      "phone": "15602135401",
+      "tags": [
+        "生活服务场所",
+        "生活服务场所"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J6K57L4T",
+      "name": "南宁之夜",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.371051,
+          22.744675
+        ]
+      },
+      "address": "秋月路16号",
+      "phone": "19163735971",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFKCOV0G",
+      "name": "内街文化创意园",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.361666,
+          22.830355
+        ]
+      },
+      "address": "东葛路与长堽路六里交叉口东南侧",
+      "phone": "0771-5665688",
+      "tags": [
+        "产业园区",
+        "产业园区|购物服务",
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LA3Z8WPO",
+      "name": "平西夜市西街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.310899,
+          22.797456
+        ]
+      },
+      "address": "星光大道46-8号",
+      "phone": "15677088270",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0G33DW35O",
+      "name": "东葛路内街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.360577,
+          22.830143
+        ]
+      },
+      "address": "东葛路与长湖路交叉口东北60米",
+      "phone": "0771-5665688",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J64CJ35T",
+      "name": "五象夜市街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.327167,
+          22.736032
+        ]
+      },
+      "address": "大沙田街道银海大道与景华路交汇处",
+      "phone": "0771-4110881",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFYYV4T",
+      "name": "Apple 南宁万象城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392386,
+          22.810977
+        ]
+      },
+      "address": "民族大道136号南宁万象城1层188店铺",
+      "phone": "4006171265",
+      "tags": [
+        "家电电子卖场",
+        "数码电子"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KK4AUXHJ",
+      "name": "华为智能生活馆•南宁万象城",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393005,
+          22.81194
+        ]
+      },
+      "address": "民族大道136号华润万象城L3-376号铺",
+      "phone": "0771-3810555",
+      "tags": [
+        "家电电子卖场",
+        "手机销售"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K0BCMH20",
+      "name": "DJI大疆I哈苏(南宁万象城概念店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392281,
+          22.8108
+        ]
+      },
+      "address": "民族大道136号万象城2层L296号",
+      "phone": "0771-5589578;19195886791",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KU9N03M3",
+      "name": "南宁朝阳广场三街两巷亚朵酒店",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321289,
+          22.820699
+        ]
+      },
+      "address": "人民东路228号通银大厦一楼",
+      "phone": "0771-5808999",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFG4A9XZ",
+      "name": "三福时尚(兴宁路步行街店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320554,
+          22.815165
+        ]
+      },
+      "address": "兴宁路95号1-3层(朝阳广场地铁站E口步行110米)",
+      "phone": "13377086841",
+      "tags": [
+        "家居建材市场",
+        "家居建材市场|购物服务",
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 4.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF3JD16",
+      "name": "百盛(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393847,
+          22.812221
+        ]
+      },
+      "address": "南湖街道万象城四楼",
+      "phone": "0771-3915188",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030306115",
+      "name": "梦之岛百货(水晶城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.369251,
+          22.81694
+        ]
+      },
+      "address": "金湖路61号梦之岛水晶城百货3层",
+      "phone": "0771-5523366",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030305ATI",
+      "name": "南宁百货大楼北楼",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.31994,
+          22.817846
+        ]
+      },
+      "address": "朝阳路39-41号",
+      "phone": "0771-2098888",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030300786",
+      "name": "南宁百货大楼-南楼(新华路店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320334,
+          22.81697
+        ]
+      },
+      "address": "朝阳路39号(朝阳广场地铁站出入口步行70米)",
+      "phone": "",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHBGHKQ",
+      "name": "万达商业广场(南宁朝阳印象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.32351,
+          22.814495
+        ]
+      },
+      "address": "东葛路118号",
+      "phone": "0771-2639636",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGYAYEE",
+      "name": "盛标·陈东购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.262895,
+          22.837966
+        ]
+      },
+      "address": "大学东路75号",
+      "phone": "18076341973",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TFVG",
+      "name": "新朝阳商业广场(民生路)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321678,
+          22.816405
+        ]
+      },
+      "address": "朝阳路38号新朝阳商务大厦",
+      "phone": "0771-5798333",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030U912",
+      "name": "北湖商业广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320753,
+          22.847507
+        ]
+      },
+      "address": "北湖北路15号",
+      "phone": "0771-3391881",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LD35KIYU",
+      "name": "五象航洋城购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37489,
+          22.76677
+        ]
+      },
+      "address": "五象大道401号(总部基地地铁站C口旁)负一楼B1-WB09号",
+      "phone": "0771-2318188",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030570A",
+      "name": "梦之岛购物中心",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.335656,
+          22.807082
+        ]
+      },
+      "address": "古城路5号",
+      "phone": "0771-2109505",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFH01C5L",
+      "name": "富雅国际生活广场",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.386516,
+          22.758854
+        ]
+      },
+      "address": "盘歌路6号",
+      "phone": "15178955944;17377135859;17861723652;18378859320",
+      "tags": [
+        "楼宇",
+        "商务写字楼"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGDEZW7",
+      "name": "兴宁路步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320877,
+          22.814969
+        ]
+      },
+      "address": "宁步行街180-204号",
+      "phone": "19968377074",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030302PPH",
+      "name": "民生路步行街(民生路步行街)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.31894,
+          22.814945
+        ]
+      },
+      "address": "民生路步行街与当阳街交叉口东北120米",
+      "phone": "0771-2843998",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGDHK1L",
+      "name": "五一文化街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.300017,
+          22.795083
+        ]
+      },
+      "address": "五一路淡村一里一巷10号",
+      "phone": "15177474287",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030UGCO",
+      "name": "台湾街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.293995,
+          22.812893
+        ]
+      },
+      "address": "龙腾路40号",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LAUZWOUR",
+      "name": "园湖路商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.339668,
+          22.826702
+        ]
+      },
+      "address": "园湖北路与民主路交叉口东南120米",
+      "phone": "0771-5695036",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JAFMMYQS",
+      "name": "亭子码头商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321156,
+          22.790227
+        ]
+      },
+      "address": "江南大道与亭洪路交叉口北40米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFEMZXX",
+      "name": "西西弗书店(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393355,
+          22.812045
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层345a、366",
+      "phone": "0771-5385713",
+      "tags": [
+        "专卖店",
+        "书店"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGPMKHK",
+      "name": "Ole精品超市(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392174,
+          22.811144
+        ]
+      },
+      "address": "民族大道136号万象城B1",
+      "phone": "0771-5713855;0771-5713866",
+      "tags": [
+        "超级市场",
+        "华润"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0L0V5HRRM",
+      "name": "李山山茶事(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "餐饮服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393967,
+          22.811041
+        ]
+      },
+      "address": "万象城",
+      "phone": "15307739129",
+      "tags": [
+        "冷饮店",
+        "冷饮店"
+      ],
+      "rating": 4.5,
+      "price_level": "20.00",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIYMCCR",
+      "name": "URBAN REVIVO南宁百盛步行街广场店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321729,
+          22.813893
+        ]
+      },
+      "address": "朝阳路9号新百盛广场1楼L1-126-130号L2-22-24号URBAN REVIVO",
+      "phone": "0771-2872235",
+      "tags": [
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGYFYT4",
+      "name": "南百MMGO",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.323971,
+          22.820449
+        ]
+      },
+      "address": "民主路20号(朝阳广场地铁站D口步行490米)",
+      "phone": "",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TBRI",
+      "name": "永凯春晖商业广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.390714,
+          22.814
+        ]
+      },
+      "address": "民族大道137号永凯大厦",
+      "phone": "19914906122",
+      "tags": [
+        "商场",
+        "商场"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHIS24X",
+      "name": "裕丰商场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319222,
+          22.816827
+        ]
+      },
+      "address": "西关路1号(近百货大楼)",
+      "phone": "0771-2617856",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0IRCU7YAL",
+      "name": "粤客隆购物广场(宗信大帽天街店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.181498,
+          23.199438
+        ]
+      },
+      "address": "安平路68号",
+      "phone": "0771-6011695;17777076568",
+      "tags": [
+        "超级市场",
+        "超市"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GKNXB36M",
+      "name": "上林·澄州水街",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.606893,
+          23.423562
+        ]
+      },
+      "address": "林安路中段",
+      "phone": "17758617297",
+      "tags": [
+        "商务住宅相关",
+        "商务住宅相关"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030305V6B",
+      "name": "横县时尚步行街(宝华中路)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.265457,
+          22.683501
+        ]
+      },
+      "address": "宝华中路附近",
+      "phone": "18878600504",
+      "tags": [
+        "特色商业街",
+        "步行街|地名地址信息",
+        "交通地名",
+        "道路名"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GDDASP24",
+      "name": "相思小镇风情街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.244467,
+          22.859692
+        ]
+      },
+      "address": "相思湖东路31号相思小镇内(北侧)",
+      "phone": "0771-5449992",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFM92H6Z",
+      "name": "星光壹悦城",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.310191,
+          22.797375
+        ]
+      },
+      "address": "淡村路5-18号(福建园地铁站H口旁)",
+      "phone": "0771-5320222",
+      "tags": [
+        "商务住宅相关",
+        "商务住宅相关"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJ9A5D6",
+      "name": "万象城2期",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393745,
+          22.811136
+        ]
+      },
+      "address": "民族大道136-6号附近",
+      "phone": "0771-5586666;0771-5589898;15361866832",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFL7EQF0",
+      "name": "雅斯特国际酒店(南宁朝阳广场地铁站店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.31942,
+          22.81821
+        ]
+      },
+      "address": "人民中路1号(朝阳广场地铁站A口步行80米)",
+      "phone": "0771-2183999",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TDM2",
+      "name": "优程八桂酒店(南宁朝阳广场地铁站三街两巷店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322472,
+          22.819689
+        ]
+      },
+      "address": "民主路51号(朝阳广场地铁站D口步行220米)",
+      "phone": "0771-3282778;18178603266",
+      "tags": [
+        "宾馆酒店",
+        "经济型连锁酒店"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LUKHVD2H",
+      "name": "广泰门(朝阳广场店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321313,
+          22.816326
+        ]
+      },
+      "address": "朝阳广场地铁站H入口地下商业街负一楼广泰门蛋糕店",
+      "phone": "15578295451",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.4,
+      "price_level": "21.00",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIM613J",
+      "name": "龙珠步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.132358,
+          23.201151
+        ]
+      },
+      "address": "仁爱路与营福路交叉口东北60米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHQC9FY",
+      "name": "南宁百货大楼(新世界店)B区",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.291238,
+          22.832393
+        ]
+      },
+      "address": "西乡塘街道大学东路98号南宁百货大楼4楼",
+      "phone": "0771-3911999",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJYQH9F",
+      "name": "昌泰东盟广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.398937,
+          22.807611
+        ]
+      },
+      "address": "合作路昌泰大厦",
+      "phone": "0771-5462223",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF294GS",
+      "name": "东方之梦The East商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.42194,
+          22.801046
+        ]
+      },
+      "address": "青环路82号恒大苹果园东方之梦D区商业地下二层C2号铺",
+      "phone": "0771-3122865",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0M6UHP8FN",
+      "name": "邕州古城·水街历史文化街区",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.316708,
+          22.814591
+        ]
+      },
+      "address": "当阳街与新华路交叉口西南60米",
+      "phone": "18977149919",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFI5EJJO",
+      "name": "官塘商业街(望仙坡小区店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.334001,
+          22.826605
+        ]
+      },
+      "address": "民主路北三里中房望仙坡小区",
+      "phone": "13878186690",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFLGE6B9",
+      "name": "江南金街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.314779,
+          22.79009
+        ]
+      },
+      "address": "福园街与亭洪路交叉口北120米",
+      "phone": "18878791558",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0L1PZ4TJD",
+      "name": "宾阳地下商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.812035,
+          23.216885
+        ]
+      },
+      "address": "地下商业街7号口山姆对面",
+      "phone": "17836486184",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJZ3MDU",
+      "name": "南洋商业街(北大小区店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.301352,
+          22.822999
+        ]
+      },
+      "address": "北大北路15-2号附近",
+      "phone": "0771-3867827",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H1B6KOHA",
+      "name": "商业步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          107.689452,
+          23.173088
+        ]
+      },
+      "address": "国泰街与文化街交叉口东北20米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF3J9MO",
+      "name": "Gucci(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392813,
+          22.81184
+        ]
+      },
+      "address": "民族大道136号南宁万象城一层126号",
+      "phone": "0771-5825115",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌皮具店|购物服务",
+        "服装鞋帽皮具店",
+        "品牌服装店|购物服务",
+        "专卖店",
+        "珠宝首饰工艺品"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KDD582FI",
+      "name": "小米之家(南宁青秀区万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392689,
+          22.81191
+        ]
+      },
+      "address": "津头街道广西壮族自治区南宁市青秀区民族大道136号南宁华润中心万象城六层646号商铺",
+      "phone": "0771-5345192",
+      "tags": [
+        "家电电子卖场",
+        "手机销售|购物服务",
+        "家电电子卖场",
+        "数码电子"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGFDXKV",
+      "name": "锦江之星品尚酒店(南宁火车站朝阳广场店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.326796,
+          22.821107
+        ]
+      },
+      "address": "民主路18号",
+      "phone": "0771-2857088;13393665608",
+      "tags": [
+        "宾馆酒店",
+        "经济型连锁酒店"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHQC9G1",
+      "name": "南宁百货大楼(南百·NGS店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.290093,
+          22.832674
+        ]
+      },
+      "address": "大学东路98号(广西大学地铁站G口旁)",
+      "phone": "",
+      "tags": [
+        "商场",
+        "购物中心"
+      ],
+      "rating": 4.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030302OKK",
+      "name": "振宁·南棉商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317837,
+          22.832798
+        ]
+      },
+      "address": "友爱南路22号",
+      "phone": "0771-3398998",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H27AWUPY",
+      "name": "农科商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.2454,
+          22.841204
+        ]
+      },
+      "address": "大学东路广西农业职业技术大学东南侧约70米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H6PUQ34D",
+      "name": "北湖商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319429,
+          22.869632
+        ]
+      },
+      "address": "北湖北路63号",
+      "phone": "13481020643",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDMEI5",
+      "name": "YCC朝阳地下商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321478,
+          22.82001
+        ]
+      },
+      "address": "朝阳广场地铁站D口步行260米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFKKA0ZN",
+      "name": "凤岭春天商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.420405,
+          22.816821
+        ]
+      },
+      "address": "凤岭春天",
+      "phone": "0771-5596866;13877193130",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF3YJ3L",
+      "name": "荣和中央商业天街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.338782,
+          22.818552
+        ]
+      },
+      "address": "",
+      "phone": "0771-5530885",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFMFYT8O",
+      "name": "南宁万象城·美誉果果电竞公寓",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.396221,
+          22.808524
+        ]
+      },
+      "address": "中柬路9号利海亚洲国际6号楼6-705号",
+      "phone": "0771-5383047;18878820679",
+      "tags": [
+        "宾馆酒店",
+        "经济型连锁酒店"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0M6R721DW",
+      "name": "薛记炒货(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393486,
+          22.812001
+        ]
+      },
+      "address": "民族大道136号南宁华润中心万象城B166商铺",
+      "phone": "19968020895",
+      "tags": [
+        "综合市场",
+        "果品市场"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TQUY",
+      "name": "桂阳商务宾馆(南宁朝阳广场地铁站店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.31937,
+          22.820567
+        ]
+      },
+      "address": "民生街道朝阳路68号金山广场C座1607室",
+      "phone": "0771-2239781;13737079325",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JROZXOJ4",
+      "name": "西大永利NEW派情景步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.294625,
+          22.832075
+        ]
+      },
+      "address": "明秀西路110号(广西大学地铁站2号口旁)",
+      "phone": "",
+      "tags": [
+        "商场",
+        "商场|购物服务",
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFS4MCH",
+      "name": "南宁百货(金湖广场店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37018,
+          22.813586
+        ]
+      },
+      "address": "南湖街道金湖广场",
+      "phone": "",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 4.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGDJ3C6",
+      "name": "江宇世纪广场金街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329662,
+          22.849744
+        ]
+      },
+      "address": "明秀路北五里与秀田路交叉口东南180米",
+      "phone": "13377189492",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHIA0JK",
+      "name": "中国东盟南宁国际步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.401313,
+          22.807988
+        ]
+      },
+      "address": "桂雅路96号第一街区10栋",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0L3A9WHZQ",
+      "name": "熊熊商业街广场",
+      "category": "shopping",
+      "sub_category": "风景名胜",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.36754,
+          22.872244
+        ]
+      },
+      "address": "金桥路辅路与玉蟾路交叉口西北60米",
+      "phone": "",
+      "tags": [
+        "公园广场",
+        "公园广场"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHDFD79",
+      "name": "金凯商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.28243,
+          22.767569
+        ]
+      },
+      "address": "金凯路38-1号",
+      "phone": "0771-2843888;13557609916;15278008425",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H61SNY89",
+      "name": "五一中路铁路商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.292596,
+          22.796649
+        ]
+      },
+      "address": "五一路与五一路北三里交叉口西北40米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303064A5",
+      "name": "盛天名都商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321716,
+          22.84854
+        ]
+      },
+      "address": "北湖北路8号",
+      "phone": "15078855965;18277123656",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFSB4CC",
+      "name": "北洋商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.300868,
+          22.822481
+        ]
+      },
+      "address": "北大北路11号",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LKNUQ39U",
+      "name": "Shokz韶音(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392664,
+          22.811948
+        ]
+      },
+      "address": "民族大道136号南宁华润中心万象城5层中庭(NIKE旁边中庭位置)",
+      "phone": "15777106309",
+      "tags": [
+        "家电电子卖场",
+        "数码电子"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIL98W6",
+      "name": "南宁书城眼镜部(民生路步行街店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.318806,
+          22.815643
+        ]
+      },
+      "address": "新华街15号南宁书城左侧第123间铺面",
+      "phone": "13657874675",
+      "tags": [
+        "专卖店",
+        "眼镜店"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H0O714SV",
+      "name": "南宁百货大楼家电(宾阳店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.814203,
+          23.221927
+        ]
+      },
+      "address": "临浦路193号广宾商厦一楼",
+      "phone": "18977103288",
+      "tags": [
+        "家电电子卖场",
+        "数码电子"
+      ],
+      "rating": 4.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030305481",
+      "name": "振宁公寓商业街(北湖商业广场店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320948,
+          22.848159
+        ]
+      },
+      "address": "北湖路西二里与北湖北路辅路交叉口西南20米",
+      "phone": "13977138729",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHIYHFK",
+      "name": "罗文商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.201579,
+          22.830067
+        ]
+      },
+      "address": "大学西路南一里与鹏飞路交叉口西60米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFH44SMQ",
+      "name": "安吉商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.296346,
+          22.881762
+        ]
+      },
+      "address": "安吉大道安吉街5号",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHB2UXG",
+      "name": "龙腾雅里商业街(中尧南路东一里)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.29596,
+          22.809809
+        ]
+      },
+      "address": "雅里上坡2号",
+      "phone": "0771-5860168",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHSMT4S",
+      "name": "广西大学站.地铁商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.290181,
+          22.83247
+        ]
+      },
+      "address": "大学东路98-98号附近",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFK8SCAV",
+      "name": "康和城商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.291278,
+          23.148251
+        ]
+      },
+      "address": "城厢镇香山大道与标营路交汇处",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUKABL1O",
+      "name": "HOKA(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392788,
+          22.811923
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层355",
+      "phone": "",
+      "tags": [
+        "体育用品店",
+        "户外用品"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030SWIG",
+      "name": "广场新区步行街(阳光城小区西)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.820511,
+          23.212856
+        ]
+      },
+      "address": "育才路与步行街一里交叉口东南20米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J3LH813F",
+      "name": "宝能城五象湖一号商业步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.387183,
+          22.727508
+        ]
+      },
+      "address": "良庆镇平乐大道35号",
+      "phone": "19914906122",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030VFK1",
+      "name": "寨柳城市花园·上林商业步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.608477,
+          23.428657
+        ]
+      },
+      "address": "丰岭路与龙湖路交叉口东140米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 4.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF2V9RA",
+      "name": "西大街商业广场",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.301982,
+          22.845932
+        ]
+      },
+      "address": "秀灵路88号(西大东门对面)天域·香格里拉1层",
+      "phone": "0771-3926899",
+      "tags": [
+        "商场",
+        "普通商场"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GRHMQ4BL",
+      "name": "东盟风情商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.601487,
+          23.436583
+        ]
+      },
+      "address": "澄州路73号西南方向70米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGX0BPL",
+      "name": "MAC(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392325,
+          22.812425
+        ]
+      },
+      "address": "民族大道136号南宁万象城B120",
+      "phone": "",
+      "tags": [
+        "个人用品/化妆品店",
+        "其它个人用品店"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0L217TP3J",
+      "name": "博士眼镜·President总统(南宁万象城L2层店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392096,
+          22.811173
+        ]
+      },
+      "address": "民族大道136号万象城2层208",
+      "phone": "0771-5785622",
+      "tags": [
+        "专卖店",
+        "眼镜店"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030305XF5",
+      "name": "南宁阳光快捷酒店(朝阳广场地铁站三街两巷店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.323354,
+          22.817151
+        ]
+      },
+      "address": "朝阳街道共和路157号雅岛贡茶",
+      "phone": "0771-3303333",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J1FN7CHF",
+      "name": "南宁百货大楼家电(心圩店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.265178,
+          22.867916
+        ]
+      },
+      "address": "心圩老街16号",
+      "phone": "0771-3386123;15177772901",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGC0ORR",
+      "name": "玫瑰园商业街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.309024,
+          22.763086
+        ]
+      },
+      "address": "江南路238号",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGA5UAW",
+      "name": "科沃斯南宁万象城店",
+      "category": "shopping",
+      "sub_category": "科教文化服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.394075,
+          22.812225
+        ]
+      },
+      "address": "民族大道136号万象城六楼",
+      "phone": "13377003538",
+      "tags": [
+        "培训机构",
+        "培训机构|购物服务",
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF304MK",
+      "name": "VGRASS(南宁万象城MALL店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392089,
+          22.811831
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层318",
+      "phone": "0771-5824807",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌服装店"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TQMH",
+      "name": "南宁和一酒店(朝阳广场地铁站店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322991,
+          22.819413
+        ]
+      },
+      "address": "朝阳街道北宁街75-77号",
+      "phone": "0771-4601929",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFG90LLD",
+      "name": "中国东盟南宁国际步行街第一街区",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402825,
+          22.808675
+        ]
+      },
+      "address": "青林路与桂雅路交叉口东120米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFL4YKY8",
+      "name": "新兴商业文化步行街(翠香园店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.482081,
+          22.757565
+        ]
+      },
+      "address": "步行街与新兴街交叉口东南100米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KDA7MQKH",
+      "name": "南宁百货大楼家电",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.417969,
+          22.882106
+        ]
+      },
+      "address": "南宁彭绍洲诊所东南侧220米",
+      "phone": "15289560884",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KDZAPCNF",
+      "name": "南宁百货大楼家电(仙葫合作店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.448817,
+          22.8079
+        ]
+      },
+      "address": "东方广场广百家超市2楼",
+      "phone": "15819984685",
+      "tags": [
+        "家电电子卖场",
+        "综合家电商场"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFKBW5BZ",
+      "name": "南宁市常超百货综合店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.419246,
+          22.876845
+        ]
+      },
+      "address": "三塘卫生院斜对面",
+      "phone": "18078153590",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHELW7Q",
+      "name": "南宁市博意百货批发部",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313432,
+          22.767527
+        ]
+      },
+      "address": "南宁经开区烟墩岭38-2号",
+      "phone": "13627880889;13878102589",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFK9F1E6",
+      "name": "南宁市宗登百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321191,
+          22.740755
+        ]
+      },
+      "address": "建福西一里与花园北路交叉口东20米",
+      "phone": "15177188758;15177188875",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.8,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LGG5U2ZM",
+      "name": "M11商业街区",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.402813,
+          22.810966
+        ]
+      },
+      "address": "朱槿路1-1号",
+      "phone": "17707880008",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFYA3L1",
+      "name": "JORYA(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392089,
+          22.811478
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层312",
+      "phone": "0771-5825191",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌服装店"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFIY9QG4",
+      "name": "DAZZLE(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39316,
+          22.812301
+        ]
+      },
+      "address": "民族大道136号南宁万象城L4层432",
+      "phone": "0771-3330891",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌服装店"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030U3AP",
+      "name": "南宁福山宾馆(朝阳广场地铁站店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319367,
+          22.820585
+        ]
+      },
+      "address": "朝阳路68号金山广场D座8层801室",
+      "phone": "15678967776",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KBOZE6FV",
+      "name": "古零镇步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.315151,
+          23.636198
+        ]
+      },
+      "address": "古零新街与010乡道交叉口西北60米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LR0DM1ZZ",
+      "name": "南宁百货大楼家电(中华路店南百家电)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.308875,
+          22.822475
+        ]
+      },
+      "address": "华强街道中华路108-9-10号",
+      "phone": "13087919961;13978811282",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KAGSK1JT",
+      "name": "南宁百货大楼家电(五象社区合作店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.328285,
+          22.759965
+        ]
+      },
+      "address": "五象大道177号",
+      "phone": "15819984685",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFLNA8JL",
+      "name": "南宁百货大楼家电(玉洞店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329777,
+          22.733205
+        ]
+      },
+      "address": "银海大道706-1号金地花园7栋121-122号",
+      "phone": "17897718186",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF29ZV8",
+      "name": "南宁市六象百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329903,
+          22.758279
+        ]
+      },
+      "address": "大沙田光明街西五巷1号",
+      "phone": "13707710476",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J3LLCFQ1",
+      "name": "南宁江南区黎家榕百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.261253,
+          22.802954
+        ]
+      },
+      "address": "五一西路7号AD11号铺面",
+      "phone": "13978621624",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030VI55",
+      "name": "横县时尚步行街-百合阁",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.26612,
+          22.683121
+        ]
+      },
+      "address": "宝华中路横县时尚步行街",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TER6",
+      "name": "恒大新城风情步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313906,
+          22.855341
+        ]
+      },
+      "address": "秀厢大道32号",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFKSXFY8",
+      "name": "南宁百货大楼家电,马山格帅家电城(新兴大道店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.168032,
+          23.708167
+        ]
+      },
+      "address": "新兴大道194一2号",
+      "phone": "0771-6999035",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFZFWL7",
+      "name": "南宁市传汉百货店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.325634,
+          22.7419
+        ]
+      },
+      "address": "大明路36号(石子塘地铁站C口步行220米)",
+      "phone": "13657879664",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGPJUY9",
+      "name": "南宁凯丰百货",
+      "category": "shopping",
+      "sub_category": "公司企业",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.285208,
+          22.79634
+        ]
+      },
+      "address": "五一路111号康城大院内西侧仓储办公区",
+      "phone": "18978942283",
+      "tags": [
+        "公司",
+        "商业贸易|购物服务",
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303071LU",
+      "name": "南宁市华甜百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.324187,
+          22.76018
+        ]
+      },
+      "address": "大沙田顺风街2号",
+      "phone": "13737030305",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFZX1WQ",
+      "name": "南宁市峰茂日用百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.33326,
+          22.724416
+        ]
+      },
+      "address": "玉龙二街32号(玉洞地铁站A口步行470米)",
+      "phone": "13377153669",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HKXCTTR0",
+      "name": "南宁市银埕百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.258167,
+          22.831698
+        ]
+      },
+      "address": "陈东村大园区26号",
+      "phone": "13317646685;15578184520",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0J6AC4COG",
+      "name": "南宁市安发百货店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322386,
+          22.740365
+        ]
+      },
+      "address": "金象三区建福街60号",
+      "phone": "15717713275;18878988442",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFG4KJVX",
+      "name": "南宁市一嘉百货批发部",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.251993,
+          22.858764
+        ]
+      },
+      "address": "心圩街道科园西十路尾滕屋新村1号",
+      "phone": "18978141815",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFICOV12",
+      "name": "南宁市双收百货(大地明珠店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.166641,
+          23.201627
+        ]
+      },
+      "address": "人民路1号",
+      "phone": "18376148148",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0L1BBYIGE",
+      "name": "室内步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.427325,
+          22.817875
+        ]
+      },
+      "address": "南湖街道高坡岭路3号南宁凤岭万达广场购物中心室内步行街3楼3008号商铺",
+      "phone": "",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KAO5X1EC",
+      "name": "南宁百货大楼家电(那马店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.388259,
+          22.634362
+        ]
+      },
+      "address": "",
+      "phone": "18878989851",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H3ZZF12Y",
+      "name": "南宁百货大楼家电(武鸣店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.286881,
+          23.146194
+        ]
+      },
+      "address": "城厢镇标营社区标营路160号金福名城小区二期B8幢1层03商铺",
+      "phone": "",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0I1NOGNSV",
+      "name": "南宁百货大楼家电友谊家电城(横县友谊店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.267998,
+          22.680823
+        ]
+      },
+      "address": "金海棠西南门旁",
+      "phone": "0771-7080618",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LDLRSR8K",
+      "name": "Qeelin南宁万象城精品店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393525,
+          22.812375
+        ]
+      },
+      "address": "民族大道136号南宁万象城L1层",
+      "phone": "18174143511",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K6NM55L2",
+      "name": "24趣街(百盛步行街广场店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321551,
+          22.814354
+        ]
+      },
+      "address": "朝阳路与民生路交叉口南100米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHIY0ZO",
+      "name": "华和步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.333632,
+          22.784864
+        ]
+      },
+      "address": "白沙南四里与白沙大道辅路交叉口东南180米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JRDZYQRT",
+      "name": "南宁百货大楼家电(黎塘上光店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.124567,
+          23.19565
+        ]
+      },
+      "address": "黎塘镇金龙大道229号",
+      "phone": "",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TPU5",
+      "name": "南宁市丽雪百货超市",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.354129,
+          22.829909
+        ]
+      },
+      "address": "长堽村南路四巷79号",
+      "phone": "13788110635",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0G0R4850A",
+      "name": "金至尊(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393176,
+          22.811978
+        ]
+      },
+      "address": "民族大道136华润中心万象城一楼",
+      "phone": "0771-4818579;15307818899",
+      "tags": [
+        "专卖店",
+        "珠宝首饰工艺品"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0I13YPQFV",
+      "name": "爱尚步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.300913,
+          22.84498
+        ]
+      },
+      "address": "秀灵路东五里1-3号独一处便捷酒店(秀灵店)附近",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFH1V0CP",
+      "name": "南宁百货大楼家电(朝阳路店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319819,
+          22.818496
+        ]
+      },
+      "address": "朝阳路39南宁百货大楼北楼F1层",
+      "phone": "",
+      "tags": [
+        "家电电子卖场",
+        "家电电子卖场"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0G399TULW",
+      "name": "南宁市沃同成百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.413094,
+          22.878616
+        ]
+      },
+      "address": "三塘北路与昆仑大道交叉口北380米",
+      "phone": "19163895310",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFGS71BH",
+      "name": "南宁桂氏百货批发部",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317309,
+          22.764408
+        ]
+      },
+      "address": "民安路28号(大沙田地铁站D口步行390米)",
+      "phone": "18107714698",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF3JA5B",
+      "name": "Koradior(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393312,
+          22.812379
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层387",
+      "phone": "0771-5824562",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌服装店"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030VIAI",
+      "name": "横县时尚步行街-迎春阁",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.265064,
+          22.683862
+        ]
+      },
+      "address": "宝华中路横县时尚步行街",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFL4B3CJ",
+      "name": "南宁市源海百货商行",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.310807,
+          22.821068
+        ]
+      },
+      "address": "华西路5-4-1号",
+      "phone": "0771-2413823;0771-2415130;18978986136",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHNR3CE",
+      "name": "南宁市六家顺百货便利店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.335933,
+          22.720511
+        ]
+      },
+      "address": "国田·秋月蓝湾1期",
+      "phone": "18278119169",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.2,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LR6CFFH5",
+      "name": "诗篇(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393025,
+          22.811925
+        ]
+      },
+      "address": "南宁万象城4楼431",
+      "phone": "",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HU6S2U84",
+      "name": "南宁百货大楼家电(马山中海店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.171897,
+          23.710665
+        ]
+      },
+      "address": "白山镇中学路299号",
+      "phone": "0771-6999078;17736630168",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LUPR50CW",
+      "name": "南宁市悦享购百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.398426,
+          22.8675
+        ]
+      },
+      "address": "合坡路33号恒力城28栋117号商铺",
+      "phone": "18775361024",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JBOZL353",
+      "name": "南宁市合凤百货商店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.342483,
+          22.76203
+        ]
+      },
+      "address": "五象大道345号聚丰苑小区",
+      "phone": "",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFLF9GQH",
+      "name": "南宁市景东百货便利店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.329758,
+          22.738312
+        ]
+      },
+      "address": "景华路与天源街交叉口西南60米",
+      "phone": "",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 3.1,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFI2OOTZ",
+      "name": "Coven Garden(百盛购物中心万象城店)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39204,
+          22.811958
+        ]
+      },
+      "address": "民族大道136号南宁万象城L3层319",
+      "phone": "",
+      "tags": [
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0M6JCEWBB",
+      "name": "文莱园区商业步行街C段",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.404175,
+          22.804325
+        ]
+      },
+      "address": "桂花路与合作路交叉口东北120米",
+      "phone": "",
+      "tags": [
+        "购物相关场所",
+        "购物相关场所"
+      ],
+      "rating": 3.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0H32U3TNO",
+      "name": "南宁重汽生活超市(衡阳东路店)",
+      "category": "shopping",
+      "sub_category": "汽车服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317593,
+          22.836441
+        ]
+      },
+      "address": "衡阳东路2号南宁筑路机械厂生活区",
+      "phone": "",
+      "tags": [
+        "汽车服务相关",
+        "汽车服务相关"
+      ],
+      "rating": 2.7,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JRCY3J3D",
+      "name": "南宁碧树日用品百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.418283,
+          22.881537
+        ]
+      },
+      "address": "陈莉口腔诊所西北侧160米",
+      "phone": "",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 2.6,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KKN1CFOX",
+      "name": "harman/kardon(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.39276,
+          22.811856
+        ]
+      },
+      "address": "民族大道136号南宁万象城L6层648",
+      "phone": "",
+      "tags": [
+        "家电电子卖场",
+        "数码电子"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0I2CMBDG1",
+      "name": "南宁市意明百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.285774,
+          22.764994
+        ]
+      },
+      "address": "友谊智慧农贸市场南门旁",
+      "phone": "",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 2.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K1PSA4FM",
+      "name": "小米之家广西南宁青秀区万象城店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.385345,
+          22.804785
+        ]
+      },
+      "address": "万象城6楼中庭",
+      "phone": "",
+      "tags": [
+        "家电电子卖场",
+        "手机销售"
+      ],
+      "rating": 2.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303077JJ",
+      "name": "南宁成华宾馆(火车站朝阳广场店)",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319266,
+          22.820956
+        ]
+      },
+      "address": "朝阳路68号金山广场D座13层",
+      "phone": "15277037722;15277037799",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 2.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFT7OHF",
+      "name": "南宁市尚永百货店",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.303835,
+          22.777269
+        ]
+      },
+      "address": "菠萝岭中一街26号",
+      "phone": "",
+      "tags": [
+        "便民商店/便利店",
+        "便民商店/便利店"
+      ],
+      "rating": 2.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0I141AWSD",
+      "name": "KENZO(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392125,
+          22.811548
+        ]
+      },
+      "address": "民族大道136号南宁万象城L2层217",
+      "phone": "",
+      "tags": [
+        "服装鞋帽皮具店",
+        "服装鞋帽皮具店"
+      ],
+      "rating": 1.5,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHW43IN",
+      "name": "隆兴商业步行街",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          107.690379,
+          23.173727
+        ]
+      },
+      "address": "城西路与隆兴一支路交叉口西50米",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "特色商业街"
+      ],
+      "rating": 1.4,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0MGM59I2Y",
+      "name": "南宁市邕宁区凤凤百货",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.460285,
+          22.78503
+        ]
+      },
+      "address": "合景·天峻广场北区",
+      "phone": "",
+      "tags": [
+        "专卖店",
+        "专营店"
+      ],
+      "rating": 1.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030VNEW",
+      "name": "横县时尚步行街-牡丹阁(暂停营业)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          109.265758,
+          22.68373
+        ]
+      },
+      "address": "宝华中路横县时尚步行街",
+      "phone": "",
+      "tags": [
+        "特色商业街",
+        "步行街"
+      ],
+      "rating": 0.9,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFF3JB2I",
+      "name": "PINKO(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "购物服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392434,
+          22.81162
+        ]
+      },
+      "address": "民族大道136号南宁万象城L2层280",
+      "phone": "0771-5825153",
+      "tags": [
+        "服装鞋帽皮具店",
+        "品牌服装店"
+      ],
+      "rating": 0.3,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGJSIBVG",
+      "name": "江西",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.102265,
+          22.774853
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHOST46",
+      "name": "苏圩",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.099784,
+          22.547767
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRYQK",
+      "name": "石埠",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.185503,
+          22.818993
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTZ7O6K",
+      "name": "大学西路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.221259,
+          22.834298
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS1FY",
+      "name": "相思湖",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.237633,
+          22.844746
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS142",
+      "name": "沙井大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.251801,
+          22.795263
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS0DX",
+      "name": "沙井",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.25415,
+          22.793768
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TKWH",
+      "name": "心圩",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.266581,
+          22.864924
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTD8CI8",
+      "name": "高新区",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.268493,
+          22.857279
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS1HC",
+      "name": "科园大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.271143,
+          22.849845
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRYT7",
+      "name": "壮锦大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.271991,
+          22.774903
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGJDIXS1",
+      "name": "上尧",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.278622,
+          22.820815
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTZ78ND",
+      "name": "五一路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.276308,
+          22.802486
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTZ8XPB",
+      "name": "鲁班路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.281995,
+          22.83562
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KU4MZMJ6",
+      "name": "广西财经学院/大学路/广西大学",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.291063,
+          22.840966
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRUUZ",
+      "name": "安吉",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.301033,
+          22.874308
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTS8BOC",
+      "name": "五里亭",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.29548,
+          22.829316
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTD7PQY",
+      "name": "龙腾路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.294344,
+          22.816563
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7WFEF",
+      "name": "秀灵路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.302079,
+          22.842432
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS1FQ",
+      "name": "那洪",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.295418,
+          22.77557
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRWRD",
+      "name": "秀安",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.308731,
+          22.864578
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGJDJCZP",
+      "name": "南铁",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.308068,
+          22.830762
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z0TA",
+      "name": "衡阳路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.309246,
+          22.831298
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z8IG",
+      "name": "淡村",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.304613,
+          22.796558
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRYI9",
+      "name": "菠萝岭",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.302841,
+          22.779655
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z0TB",
+      "name": "万秀村",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.314028,
+          22.850925
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUBCT33J",
+      "name": "友爱路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313292,
+          22.840199
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KU4AUEM4",
+      "name": "亭洪路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.306086,
+          22.78652
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFHOSW8O",
+      "name": "石柱岭",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.306344,
+          22.784339
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRY3I",
+      "name": "衡阳",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313509,
+          22.83387
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS14I",
+      "name": "10+1商业大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.308264,
+          22.788826
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TKWG",
+      "name": "华强",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.312935,
+          22.820393
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z8IE",
+      "name": "水街",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.312451,
+          22.814497
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030UNIH",
+      "name": "白沙大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.308036,
+          22.779627
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TKWJ",
+      "name": "明秀路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320625,
+          22.847887
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS0QH",
+      "name": "星光大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.312447,
+          22.786506
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS39A",
+      "name": "北湖",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321747,
+          22.850487
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B03030TKWF",
+      "name": "北湖路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322252,
+          22.848368
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDRV4D",
+      "name": "朝阳",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.318901,
+          22.819757
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z0T7",
+      "name": "人民路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319486,
+          22.82098
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7ZDZJ",
+      "name": "南棉商业街",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321782,
+          22.834389
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTS9K7U",
+      "name": "步行街",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319636,
+          22.815421
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "0771-2861002",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS2HF",
+      "name": "秀厢大道",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.326759,
+          22.860468
+        ]
+      },
+      "address": "西乡塘区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KUB7Z8MK",
+      "name": "万达",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320785,
+          22.815664
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDS0WS",
+      "name": "南国花园",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317749,
+          22.777781
+        ]
+      },
+      "address": "江南区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFFDSCPK",
+      "name": "中山",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.323527,
+          22.809059
+        ]
+      },
+      "address": "青秀区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0FFJWT9SJ",
+      "name": "人民公园",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.325814,
+          22.82455
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTZ95Z3",
+      "name": "南环路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.324577,
+          22.81233
+        ]
+      },
+      "address": "青秀区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTS79P3",
+      "name": "中山路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.324606,
+          22.81038
+        ]
+      },
+      "address": "青秀区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HGTS9D5R",
+      "name": "公园路",
+      "category": "shopping",
+      "sub_category": "地名地址信息",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.327706,
+          22.829372
+        ]
+      },
+      "address": "兴宁区",
+      "phone": "",
+      "tags": [
+        "热点地名",
+        "热点地名"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GK0HA1SV",
+      "name": "万象城地下停车场",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392931,
+          22.811447
+        ]
+      },
+      "address": "民族大道136号华润万象城F1",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "公共停车场"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10703065",
+      "name": "万象城(地铁站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392022,
+          22.813041
+        ]
+      },
+      "address": "1号线",
+      "phone": "0771-2201000,0771-2779700",
+      "tags": [
+        "地铁站",
+        "地铁站"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX10021287",
+      "name": "万象城地铁站A口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.390677,
+          22.813315
+        ]
+      },
+      "address": "1号线",
+      "phone": "0771-2201000,0771-2779700",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV11535662",
+      "name": "万象城(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.395777,
+          22.812365
+        ]
+      },
+      "address": "D83路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV09516410",
+      "name": "万象城(民族青秀路口公交站)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.3922,
+          22.812825
+        ]
+      },
+      "address": "机场巴士2号线",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0LDZ5QE9N",
+      "name": "北湖万象城",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.325449,
+          22.83746
+        ]
+      },
+      "address": "北湖南路与南棉街交叉口北240米",
+      "phone": "",
+      "tags": [
+        "住宅区",
+        "住宅小区"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HDTRM404",
+      "name": "万象国际(南宁万象城店)",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.390692,
+          22.814369
+        ]
+      },
+      "address": "民族大道永凯春晖大厦2层",
+      "phone": "0771-4669090",
+      "tags": [
+        "楼宇",
+        "商务写字楼"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0GK0H9T9U",
+      "name": "万象城地下停车场(入口)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393307,
+          22.811646
+        ]
+      },
+      "address": "津头街道民族大道136号万象城M1",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "停车场入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0KRXH6FYT",
+      "name": "蔚来城市展厅(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "汽车销售",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392882,
+          22.811612
+        ]
+      },
+      "address": "民族大道136号南宁万象城L2层连廊",
+      "phone": "18677057337",
+      "tags": [
+        "汽车销售",
+        "汽车销售"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX10021286",
+      "name": "万象城地铁站B口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.391148,
+          22.812194
+        ]
+      },
+      "address": "1号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX10024855",
+      "name": "万象城地铁站E口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.393729,
+          22.8126
+        ]
+      },
+      "address": "1号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0JR27JF6Q",
+      "name": "卫生间(南宁万象城)",
+      "category": "shopping",
+      "sub_category": "公共设施",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.392484,
+          22.811361
+        ]
+      },
+      "address": "民族大道136号南宁万象城B1层",
+      "phone": "",
+      "tags": [
+        "公共厕所",
+        "公共厕所"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10532020",
+      "name": "朝阳广场(地铁站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320842,
+          22.817093
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "0771-2201000,0771-2779550",
+      "tags": [
+        "地铁站",
+        "地铁站"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10935722",
+      "name": "朝阳广场(朝阳北宁路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320936,
+          22.817092
+        ]
+      },
+      "address": "301路;31路;32路;5路;6路;704路;8路;B21路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10267314",
+      "name": "朝阳广场(民生朝阳路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322483,
+          22.815521
+        ]
+      },
+      "address": "604路;78路;D82路;D83路;K87路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV11032289",
+      "name": "朝阳广场(共和路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.3219,
+          22.81924
+        ]
+      },
+      "address": "B24路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10267521",
+      "name": "朝阳广场(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321991,
+          22.813827
+        ]
+      },
+      "address": "(停运)218路;212路(广西高峰森林公园);218路(17点前);218路(17点后);301路;701路;B128路;B23路;夜间特色漫游1路;特色漫游1路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10954190",
+      "name": "朝阳广场(人民民主路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321922,
+          22.820929
+        ]
+      },
+      "address": "218路(17点前);301路;704路;72路;805路;805路(经美丽南方北门);K87路;地铁快巴17路;夜间特色漫游1路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909434",
+      "name": "朝阳广场地铁站出入口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320798,
+          22.818117
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10942841",
+      "name": "朝阳广场(共和新华路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322302,
+          22.818481
+        ]
+      },
+      "address": "212路(广西高峰森林公园);212路(高峰农业物流市场);26路;609路;72路;78路;K87路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909443",
+      "name": "朝阳广场地铁站A口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319964,
+          22.818475
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10866708",
+      "name": "朝阳广场(人民友爱路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.322815,
+          22.821793
+        ]
+      },
+      "address": "40路;58路;81路;89路;B85路;地铁快巴24路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10847547",
+      "name": "朝阳广场(朝阳新华路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321317,
+          22.815878
+        ]
+      },
+      "address": "301路;31路;32路;5路;6路;704路;8路;9路;B10路;B21路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV10847772",
+      "name": "朝阳广场(新华共和路口)(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321939,
+          22.819325
+        ]
+      },
+      "address": "B24路;K22路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909437",
+      "name": "朝阳广场地铁站D口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321209,
+          22.818673
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909444",
+      "name": "朝阳广场地铁站E口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.320642,
+          22.815951
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909438",
+      "name": "朝阳广场地铁站H口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321303,
+          22.816393
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909439",
+      "name": "朝阳广场地铁站I口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321171,
+          22.816777
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909442",
+      "name": "朝阳广场地铁站C口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321204,
+          22.816653
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "0771-2201000,0771-2779550",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909435",
+      "name": "朝阳广场地铁站F口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321285,
+          22.815448
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K2LAIH72",
+      "name": "浙商大酒店南宁朝阳广场火车站地铁店地面停车场",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319913,
+          22.830851
+        ]
+      },
+      "address": "浙商大酒店(南宁朝阳广场火车站地铁店)",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "公共停车场"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV09429708",
+      "name": "朝阳广场地铁站D口(公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321348,
+          22.818513
+        ]
+      },
+      "address": "地铁快巴24路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "公交车站相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BV11668056",
+      "name": "朝阳广场站(快速公交站)",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.319077,
+          22.820427
+        ]
+      },
+      "address": "B01路;B10路;B14路;B19路;B21路;B24路",
+      "phone": "",
+      "tags": [
+        "公交车站",
+        "快速公交站"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_BX09909440",
+      "name": "朝阳广场地铁站G口",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321558,
+          22.815772
+        ]
+      },
+      "address": "1号线;2号线",
+      "phone": "",
+      "tags": [
+        "地铁站",
+        "出入口"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K1X79NV2",
+      "name": "雅斯特美途酒店南宁朝阳广场地铁站钻石广场店大堂",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321172,
+          22.818055
+        ]
+      },
+      "address": "雅斯特美途酒店(南宁朝阳广场地铁站钻石广场店)",
+      "phone": "",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0IRHUST41",
+      "name": "维也纳国际酒店南宁朝阳广场剧场地铁站店大堂",
+      "category": "shopping",
+      "sub_category": "住宿服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.313894,
+          22.803817
+        ]
+      },
+      "address": "维也纳国际酒店(南宁朝阳广场剧场地铁站店)",
+      "phone": "",
+      "tags": [
+        "宾馆酒店",
+        "宾馆酒店"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0HKTRL89Y",
+      "name": "锦江之星品尚(南宁朝阳广场人民公园店)停车场",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.327105,
+          22.821066
+        ]
+      },
+      "address": "民主路18号锦江之星品尚酒店(南宁火车站朝阳广场店)",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "公共停车场"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0IBHCJ3LQ",
+      "name": "城市便捷酒店(南宁朝阳广场地铁站店)地下停车场",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.315981,
+          22.817372
+        ]
+      },
+      "address": "人民中路14号城市便捷酒店(南宁朝阳广场地铁站三街两巷店)",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "公共停车场"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303074AB",
+      "name": "朝阳广场-公共厕所",
+      "category": "shopping",
+      "sub_category": "公共设施",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321153,
+          22.819935
+        ]
+      },
+      "address": "公园路8号附近",
+      "phone": "",
+      "tags": [
+        "公共厕所",
+        "公共厕所"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0303077TT",
+      "name": "万茂钻石广场",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321128,
+          22.817674
+        ]
+      },
+      "address": "朝阳路66号(朝阳广场地铁站出入口步行50米)",
+      "phone": "",
+      "tags": [
+        "楼宇",
+        "商务写字楼"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0K1K1LP0Z",
+      "name": "朝阳广场车迷狂欢乘车点",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.321861,
+          22.82103
+        ]
+      },
+      "address": "人民东路47号",
+      "phone": "",
+      "tags": [
+        "交通服务相关",
+        "交通服务相关"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B0MA27RPR8",
+      "name": "美豪怡致酒店南宁朝阳广场火车站地铁站店停车场",
+      "category": "shopping",
+      "sub_category": "交通设施服务",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.317038,
+          22.833306
+        ]
+      },
+      "address": "友爱南路26-8号",
+      "phone": "",
+      "tags": [
+        "停车场",
+        "公共停车场"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030306ZXN",
+      "name": "南宁百货大楼股份有限公司宿舍",
+      "category": "shopping",
+      "sub_category": "商务住宅",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.328762,
+          22.84039
+        ]
+      },
+      "address": "望州路北二里27号",
+      "phone": "",
+      "tags": [
+        "住宅区",
+        "宿舍"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_B030307CZI",
+      "name": "南宁百货大楼股份有限公司仓库",
+      "category": "shopping",
+      "sub_category": "公司企业",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.331315,
+          22.838699
+        ]
+      },
+      "address": "望州路北二里32-2号",
+      "phone": "",
+      "tags": [
+        "公司",
+        "公司"
+      ],
+      "rating": 0.0,
+      "price_level": "",
+      "business_hours": "",
+      "images": [],
+      "description": "",
+      "recommend_reason": "",
+      "distance": null
+    },
+    {
+      "id": "poi_shopping_cur_300",
+      "name": "生榨米粉（水街店）",
+      "category": "shopping",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37,
+          22.82
+        ]
+      },
+      "tags": [],
+      "rating": 4.5
+    },
+    {
+      "id": "poi_shopping_cur_301",
+      "name": "朝阳商圈",
+      "category": "shopping",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37,
+          22.82
+        ]
+      },
+      "tags": [],
+      "rating": 4.5
+    },
+    {
+      "id": "poi_shopping_cur_302",
+      "name": "中山路水街",
+      "category": "shopping",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          108.37,
+          22.82
+        ]
+      },
+      "tags": [],
+      "rating": 4.5
+    }
+  ]
+}
